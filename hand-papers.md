@@ -12,6 +12,14 @@ _Srinath Sridhar, Franziska Mueller, Michael Zollhöfer, Dan Casas, Antti Oulasv
 
 _Gabyong Park, Antonis Argyros, Woontack Woo_
 
+## ICCV
+
+##### [\[ieee 7410800\]](http://ieeexplore.ieee.org/document/7410800/) Understanding Everyday Hands in Action from RGB-D Images [\[PDF\]](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7410800) [\[notes\]](ieee-7410800)
+
+_Gregory Rogez, James S. Supancic, Deva Ramanan_
+
+
+
 # 2017
 
 ##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
