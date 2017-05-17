@@ -29,3 +29,9 @@ Hand Pose Estimation
     - provide a first estimation by classifier (discriminative)
     - optimize this solution using a model (generative)
 
+# Datasets
+
+- can be acquired using equipment that modify the appearance of the hand (can still be used for depth maps)
+
+    - magnetic sensor
+    - inertial sensors
