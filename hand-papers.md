@@ -6,6 +6,12 @@
 
 _Srinath Sridhar, Franziska Mueller, Michael Zollhöfer, Dan Casas, Antti Oulasvirta, Christian Theobalt_
 
+## CGI (Computer Graphics International)
+
+##### [\[acm 2949044\]](http://dl.acm.org/citation.cfm?id=2949044) Efficient 3D Hand Tracking in Articulation Subspaces for the Manipulation of Virtual Objects [\[PDF\]](http://delivery.acm.org/10.1145/2950000/2949044/p33-park.pdf?ip=128.93.66.15&id=2949044&acc=ACTIVE%20SERVICE&key=7EBF6E77E86B478F%2EB15F670AD7AA56AD%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=937465001&CFTOKEN=61601009&__acm__=1495020619_174e75ffc5969ea5f291a4ac31e5beb4) [\[notes\]](acm-2949044)
+
+_Gabyong Park, Antonis Argyros, Woontack Woo_
+
 # 2017
 
 ##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
