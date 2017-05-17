@@ -1,0 +1,28 @@
+Hand Pose Estimation
+====================
+
+# Challenges
+
+- Uniform appearance
+    - uniform color
+    - redundant patterns
+
+- Occlusion
+    - self occlusion
+    - occluded by object during object manipulation
+
+
+# Main approaches
+
+- Discriminative : train a classifier
+
+    - used to estimate hand pose from a single frame
+
+- Generative : optimization problem
+
+    - objective function that quantifies the discrepancy between visual objervations from 3D image senfor and 3D hand model hypothesis
+    - often non-differentiable and with local minima
+    - computationally expensive
+
+- Hybrid
+
