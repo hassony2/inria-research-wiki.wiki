@@ -26,3 +26,6 @@ Hand Pose Estimation
 
 - Hybrid
 
+    - provide a first estimation by classifier (discriminative)
+    - optimize this solution using a model (generative)
+
