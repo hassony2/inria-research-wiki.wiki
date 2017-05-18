@@ -18,7 +18,11 @@ _Gabyong Park, Antonis Argyros, Woontack Woo_
 
 _Gregory Rogez, James S. Supancic, Deva Ramanan_
 
+## Robotics: Science and Systems
 
+##### [rss 001] Understanding Hand-Object Manipulation with Grasp Types and Object Attributes  [\[PDF\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/pubs/Cai_RSS2016.pdf)  [\[project page\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/grasp_object.html) [\[notes\]](rss-001)
+
+_Minjie Cai, Kris M. Kitani, Yoichi Sato_
 
 # 2017
 
