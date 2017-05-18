@@ -2,7 +2,7 @@ Hand Pose Estimation
 ====================
 # Advantages
 
-Good perspective to analyze hand-object interactions
+- Good perspective to analyze hand-object interactions
 
 # Challenges
 
