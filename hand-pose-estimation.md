@@ -14,6 +14,8 @@ Hand Pose Estimation
     - self occlusion
     - occluded by object during object manipulation
 
+- Ground Truth acquisition
+   - 3D estimation is challenging
 
 # Main approaches
 
