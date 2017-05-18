@@ -18,6 +18,12 @@ _Gabyong Park, Antonis Argyros, Woontack Woo_
 
 _Gregory Rogez, James S. Supancic, Deva Ramanan_
 
+## IJCV
+
+##### [\[arxiv 1506.02178\]](https://arxiv.org/abs/1506.02178) Capturing Hands in Action using Discriminative Salient Points and Physics Simulation [\[PDF\]](https://arxiv.org/pdf/1506.02178.pdf) [\[project page\]](http://files.is.tue.mpg.de/dtzionas/Hand-Object-Capture/) [\[notes\]](1506.02178)
+
+_Dimitrios Tzionas, Luca Ballan, Abhilash Srikantha, Pablo Aponte, Marc Pollefeys, Juergen Gall_
+
 ## Robotics: Science and Systems
 
 ##### [rss 001] Understanding Hand-Object Manipulation with Grasp Types and Object Attributes  [\[PDF\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/pubs/Cai_RSS2016.pdf)  [\[project page\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/grasp_object.html) [\[notes\]](rss-001)
