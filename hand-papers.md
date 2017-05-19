@@ -16,6 +16,10 @@
 
 #####  [\[arxiv 1704.02224\]](https://arxiv.org/abs/1704.02224) Hand3D: Hand Pose Estimation using 3D Neural Network [\[PDF\]](https://arxiv.org/pdf/1704.02224.pdf)    [\[project page\]](http://www.idengxm.com/hand3d/index.html)   [\[notes\]](1704.02224)
 
+_Xiaoming Deng, Shuo Yang, Yinda Zhang, Ping Tan, Liang Chang, Hongan Wang_
+
+_read 19/05/2017_
+
 ##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
 
 _Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan Casas, Christian Theobalt_
