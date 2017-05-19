@@ -47,3 +47,10 @@ _read 18/05/2017_
 _Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan Casas, Christian Theobalt_
 
 _read 16/05/2017_
+
+# Thesis
+
+## 2016
+
+[Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) [Tracking Hands in Action for
+Gesture-based Computer Input](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
