@@ -1,4 +1,6 @@
--- template
+-- template --
+ [\[id\]]() TITLE [\[PDF\]]()    [\[project page\]]()    [\[dataset\]]()    [\[notes\]]()
+-- template --
 
 ## Table of Contents
  - [Papers](#papers)
