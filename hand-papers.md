@@ -1,4 +1,23 @@
-# 2016
+
+## Table of Contents
+ - [Papers](#papers)
+    - [2017](#2017-papers)
+    - [2016](#2016-papers)
+ - [Theses](#theses)
+    - [2016](#2016-theses)
+
+# Papers
+
+## 2017 papers
+
+##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
+
+_Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan Casas, Christian Theobalt_
+
+_read 16/05/2017_
+
+
+# 2016 Papers
 
 ## ECCV
 
@@ -40,17 +59,9 @@ _Minjie Cai, Kris M. Kitani, Yoichi Sato_
 
 _read 18/05/2017_
 
-# 2017
+# Theses
 
-##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
-
-_Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan Casas, Christian Theobalt_
-
-_read 16/05/2017_
-
-# Thesis
-
-## 2016
+## 2016 theses
 
 ##### [Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) Tracking Hands in Action for Gesture-based Computer Input [\[PDF\]](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
 
