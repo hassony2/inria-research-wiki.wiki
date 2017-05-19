@@ -83,7 +83,7 @@ _read 19/05/2017_
 
 ### CVWW (computer vision winter workshop)
 
-##### [\[1502.06807\]](https://arxiv.org/abs/1502.06807) Hands Deep in Deep Learning for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1502.06807.pdf)  [\[code\]](https://github.com/jsupancic/deep_hand_pose) [\[notes\]](1502.06807)
+##### [\[1502.06807\]](https://arxiv.org/abs/1502.06807) Hands Deep in Deep Learning for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1502.06807.pdf)  [\[code\]](https://github.com/moberweger/deep-prior) [\[notes\]](1502.06807)
 
 _Markus Oberweger, Paul Wolhart, Vincent Lepetit_
 
