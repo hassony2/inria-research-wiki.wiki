@@ -78,11 +78,20 @@ _Aaron Wetzler, Ron Slossberg, Ron Kimmel_
 
 _read 19/05/2017_
 
+### CVWW (computer vision winter workshop)
+
+##### [\[1502.06807\]](https://arxiv.org/abs/1502.06807) Hands Deep in Deep Learning for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1502.06807.pdf)  [\[code\]](https://github.com/jsupancic/deep_hand_pose) [\[notes\]](1502.06807)
+
+_Markus Oberweger, Paul Wolhart, Vincent Lepetit_
+
+_read 17/05/2017_
+
 ### ICRA
 
 ##### [\[ieee-7139367\]](http://ieeexplore.ieee.org/document/7139367/) A Scalable Approach for Understanding the Visual Structures of Hand Grasp [\[PDF\]](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7139367)  [\[notes\]](ieee-7139367) 
 
 _Minjie Cai, Kris M Kitani, Yoichi Sato_
+
 _read 19/05/207_
 
 # Theses
