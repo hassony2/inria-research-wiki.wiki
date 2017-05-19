@@ -60,6 +60,15 @@ _Minjie Cai, Kris M. Kitani, Yoichi Sato_
 
 _read 18/05/2017_
 
+## 2015 papers
+
+### BMVC
+
+##### [\[arxiv 1507.05726\]](https://arxiv.org/abs/1507.05726) Rule Of Thumb: Deep derotation for improved fingertip detection [\[PDF\]](https://arxiv.org/pdf/1507.05726.pdf) [\[notes\]](1507.05726)
+
+_Aaron Wetzler, Ron Slossberg, Ron Kimmel_
+
+
 # Theses
 
 ## 2016 theses
