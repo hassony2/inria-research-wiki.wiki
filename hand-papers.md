@@ -52,5 +52,10 @@ _read 16/05/2017_
 
 ## 2016
 
-##### [Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) Tracking Hands in Action for
-Gesture-based Computer Input [\[PDF\]](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
+##### [Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) Tracking Hands in Action for Gesture-based Computer Input [\[PDF\]](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
+
+_Universität des Saarlandes_
+
+##### [Dimitrios Tzionas](https://www.dimtzionas.com/) Capturing Hand-Object Interaction and Reconstruction of Manipulated Objects [\[PDF\]](https://ps.is.tuebingen.mpg.de/uploads_file/attachment/attachment/340/Thesis_FINAL_online.pdf)
+
+_Max Planck Institute for Intelligent Systems, Tübingen_ 
