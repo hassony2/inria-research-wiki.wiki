@@ -14,11 +14,15 @@ _read 16/05/2017_
 
 _Gabyong Park, Antonis Argyros, Woontack Woo_
 
+_read 16/05/2017_
+
 ## ICCV
 
 ##### [\[ieee 7410800\]](http://ieeexplore.ieee.org/document/7410800/) Understanding Everyday Hands in Action from RGB-D Images [\[PDF\]](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7410800) [\[notes\]](ieee-7410800)
 
 _Gregory Rogez, James S. Supancic, Deva Ramanan_
+
+_read 11/05/2017_
 
 ## IJCV
 
@@ -26,14 +30,20 @@ _Gregory Rogez, James S. Supancic, Deva Ramanan_
 
 _Dimitrios Tzionas, Luca Ballan, Abhilash Srikantha, Pablo Aponte, Marc Pollefeys, Juergen Gall_
 
+_read 18/05/2017_
+
 ## Robotics: Science and Systems
 
 ##### [rss 001] Understanding Hand-Object Manipulation with Grasp Types and Object Attributes  [\[PDF\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/pubs/Cai_RSS2016.pdf)  [\[project page\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/grasp_object.html) [\[notes\]](rss-001)
 
 _Minjie Cai, Kris M. Kitani, Yoichi Sato_
 
+_read 18/05/2017_
+
 # 2017
 
 ##### [\[arxiv 1704.02201\]](https://arxiv.org/abs/1704.02201) **Real-time Hand Tracking under Occlusion from an Egocentric RGB-D Sensor** [\[PDF\]](https://arxiv.org/pdf/1704.02201v1.pdf) [\[project page might appear here\]](http://handtracker.mpi-inf.mpg.de/) \[dataset\]  [\[notes\]](1704.02201)
 
 _Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan Casas, Christian Theobalt_
+
+_read 16/05/2017_
