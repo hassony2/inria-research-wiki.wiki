@@ -67,6 +67,6 @@ _read 18/05/2017_
 
 _Universität des Saarlandes_
 
-##### [Dimitrios Tzionas](https://www.dimtzionas.com/) Capturing Hand-Object Interaction and Reconstruction of Manipulated Objects [\[PDF\]](https://ps.is.tuebingen.mpg.de/uploads_file/attachment/attachment/340/Thesis_FINAL_online.pdf) (see [\[arxiv 1506.02178\]])
+##### [Dimitrios Tzionas](https://www.dimtzionas.com/) Capturing Hand-Object Interaction and Reconstruction of Manipulated Objects [\[PDF\]](https://ps.is.tuebingen.mpg.de/uploads_file/attachment/attachment/340/Thesis_FINAL_online.pdf) (see notes on [\[arxiv 1506.02178\]](1506.02178))
 
 _Max Planck Institute for Intelligent Systems, Tübingen_ 
