@@ -2,7 +2,10 @@ Hand Pose Estimation
 ====================
 # Advantages
 
+## First person view
+
 - Good viewing perspective to analyze hand-object interactions
+- Possibility of continuous recording of natural hand interactions
 
 # Challenges
 
