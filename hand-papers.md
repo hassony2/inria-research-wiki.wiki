@@ -52,5 +52,5 @@ _read 16/05/2017_
 
 ## 2016
 
-[Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) [Tracking Hands in Action for
-Gesture-based Computer Input](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
+##### [Srinath Sridhar](http://people.mpi-inf.mpg.de/%7Essridhar/) Tracking Hands in Action for
+Gesture-based Computer Input [\[PDF\]](http://people.mpi-inf.mpg.de/%7Essridhar/pubs/Dissertation_SrinathSridhar.pdf)
