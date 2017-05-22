@@ -2,13 +2,13 @@ Welcome to my research wiki
 
 Here you will find various notes and links to resources (papers, codes, ...)
 
-#### Papers
+### Papers
 
 ##### [hand papers](hand-papers) for a list of annotated papers that focus on hands (hand pose estimation, hand tracking, grasp recognition, ...)  
 
 ##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
 
-#### Personal notes
+### Personal notes
 
 Notes on various subjects linked to my research
 
@@ -16,7 +16,7 @@ Notes on various subjects linked to my research
 
 ##### [grasps](grasps) for general notes on the subject of hand grasps (defintions, involved physics and equations, ...)
 
-#### Datasets
+### Datasets
 
 ##### [hand datasets](hand-datasets) for links to hand datasets, associated web pages and papers
 
