@@ -65,3 +65,18 @@ Grasp is stable if the stiffness matrix is positive definite (stiffness matrix?)
 ## Independent contact regions (ICRs)
 
 Set of regions where each finger can be independently placed anywhere without the grasp loosing force-closure property
+
+Interesting because provides robustness to the grasp in front of positioning errors.
+
+
+# Defintions
+
+## Polytope
+
+**Definition** : bounded polyhedron where polyhedron is composed of a finite number of intersections of half-spaces : spaces that can be defined as {Ax <= b}
+
+### projection of polytope
+
+{x1 such that there exist x1 such that [x1, x2] belongs to polytope}
+
+[MIT slides for more about polytopes](http://www.mit.edu/~parrilo/cdc03_workshop/05_linear_elimination_2003_12_07_02_screen.pdf)
