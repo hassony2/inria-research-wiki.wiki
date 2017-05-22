@@ -8,6 +8,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
 
+##### [grasp papers](grasp-papers) for papers that focus on grasps (usually robotics approach)
+
 ### Personal notes
 
 Notes on various subjects linked to my research
