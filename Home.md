@@ -1,1 +1,24 @@
-Welcome to the inria wiki!
+Welcome to my research wiki
+
+Here you will find various notes and links to resources (papers, codes, ...)
+
+#### Papers
+
+##### [hand papers](hand-papers) for a list of annotated papers that focus on hands (hand pose estimation, hand tracking, grasp recognition, ...)  
+
+##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
+
+#### Personal notes
+
+Notes on various subjects linked to my research
+
+##### [hand pose estimation](hand-pose-estimation) for general notes on the problem of estimating the hand's position in images and videos
+
+##### [grasps](grasps) for general notes on the subject of hand grasps (defintions, involved physics and equations, ...)
+
+#### Datasets
+
+##### [hand datasets](hand-datasets) for links to hand datasets, associated web pages and papers
+
+
+
