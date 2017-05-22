@@ -16,6 +16,8 @@ Notes on various subjects linked to my research
 
 ##### [grasps](grasps) for general notes on the subject of hand grasps (defintions, involved physics and equations, ...)
 
+##### [hand teams](hand-teams) names and strong points/specialties of various authors
+
 ### Datasets
 
 ##### [hand datasets](hand-datasets) for links to hand datasets, associated web pages and papers
