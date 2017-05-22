@@ -7,3 +7,11 @@
 _Máximo A. Roa, Raúl Suárez_
 
 _read 22/05/2017_
+
+## 2008 The International Journal of Robotics Research
+
+##### [\[ijrr-0278364907087172\]](http://journals.sagepub.com/doi/abs/10.1177/0278364907087172) Robotic Grasping of Novel Objects using Vision [\[PDF\]](http://journals.sagepub.com/doi/pdf/10.1177/0278364907087172)  [\[project page\]](http://pr.cs.cornell.edu/grasping/)   [\[notes\]](ijrr-0278364907087172)
+
+_Ashutosh Saxena, Justin Driemeyer, Andrew Ng._
+
+_read 22/05/2017_
