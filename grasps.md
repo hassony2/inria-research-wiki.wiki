@@ -44,7 +44,8 @@ Force closure implies that for any arbitrary wrench \w there exists an intensity
 
 Force closure =/=> stability (what happens when perturbation from equilibrium occurs)
 
-But some ways of filtering good force closures is to look for regions where neighbor candidates also yield force closure according to [Data-Driven Grasp Synthesis - A Survey](1309.2660)
+But some ways of filtering good force closures is to look for regions where neighbor candidates also yield force closure , another mentionned approach is to test for stability by perturbing the system according to [Data-Driven Grasp Synthesis - A Survey](1309.2660).
+
 
 ## Form closure
 
