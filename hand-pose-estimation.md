@@ -22,15 +22,25 @@ Hand Pose Estimation
 
 # Main approaches
 
-- Discriminative : train a classifier
+- Discriminative : train a classifier to learn a mapping from observations to poses
 
     - used to estimate hand pose from a single frame
+    - Advantages
+        - Faster
+        - do not require initialization
+    - Challenges
+        - less accurate
 
 - Generative : optimization problem
 
     - objective function that quantifies the discrepancy between visual objervations from 3D image senfor and 3D hand model hypothesis
-    - often non-differentiable and with local minima
-    - computationally expensive
+    - Advantages
+        - exploit time continuity
+        - more accurate
+    - Challenges
+        - often non-differentiable and with local minima
+        - computationally expensive
+
 
 - Hybrid
 
