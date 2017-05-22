@@ -36,7 +36,7 @@ Finger can exert a pure torsional moment
 
 For any arbitrary wrench it is in equilibrium
 
-Force closure implies that for any arbitrary wernch \w there existes an intensity vector \lambda such that W\lambda = \w
+Force closure implies that for any arbitrary wrench \w there exists an intensity vector \lambda such that W\lambda = \w
 
 Force closure =/=> stability (what happens when perturbation from equilibrium occurs)
 
