@@ -1,5 +1,5 @@
 -- template --
- [\[id\]]() TITLE [\[PDF\]]()    [\[project page\]]()    [\[dataset\]]()    [\[notes\]]()
+##### [\[id\]]() TITLE [\[PDF\]]()    [\[project page\]]()    [\[dataset\]]()    [\[notes\]]()
 -- template --
 
 ## Table of Contents
@@ -26,6 +26,12 @@ _Franziska Mueller, Dushyant Mehta, Oleksandr Sotnychenko, Srinath Sridhar, Dan 
 
 _read 16/05/2017_
 
+
+##### [\[1705.05301\]](https://arxiv.org/abs/1705.05301) Back to RGB: 3D tracking of hands and hand-object interactions based on short-baseline stereo [\[PDF\]](https://arxiv.org/pdf/1705.05301.pdf)    [\[notes\]](1705.05301)
+
+_Paschalis Panteleris, Antonis Argyros_
+
+_read 22/05/2017_
 
 # 2016 Papers
 
