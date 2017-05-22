@@ -36,6 +36,8 @@ Finger can exert a pure torsional moment
 
 For any arbitrary wrench it is in equilibrium
 
+The forces applied at the contact points ensure the object immobility
+
 Force closure implies that for any arbitrary wrench \w there exists an intensity vector \lambda such that W\lambda = \w
 
 Force closure =/=> stability (what happens when perturbation from equilibrium occurs)
@@ -59,3 +61,7 @@ Exists a unique decomposition of grasp forces into internal and equilibrating fo
 ## Stability
 
 Grasp is stable if the stiffness matrix is positive definite (stiffness matrix?)
+
+## Independent contact regions (ICRs)
+
+Set of regions where each finger can be independently placed anywhere without the grasp loosing force-closure property
