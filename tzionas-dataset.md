@@ -1,12 +1,16 @@
-# Capturing Hands in Action using Discriminative Salient Points and Physics Simulation
 
-[Tzionas dataset](http://files.is.tue.mpg.de/dtzionas/Hand-Object-Capture/
+## Tzionas datasets 2013-2016
+##### [\[tzionas dataset details\]](tzionas-dataset) Capturing Hands in Action using Discriminative Salient Points and Physics Simulation [\[PDF\]](https://arxiv.org/pdf/1506.02178.pdf) [\[project page\]](http://files.is.tue.mpg.de/dtzionas/Hand-Object-Capture/) [\[notes on paper\]](1506.02178)
 
-## Dataset content
+_Dimitrios Tzionas, Luca Ballan, Abhilash Srikantha, Pablo Aponte, Marc Pollefeys, Juergen Gall_
 
-rgb folder contains png images
+_read 18/05/2017_
 
-joints_2D_GT contain the ground truth for 14 joints per hand in 2D as .txt files
+## Dataset folder structure
 
-3D ground truth TODO 
+- rgb folder contains png images
+
+- joints_2D_GT contain the ground truth for 14 joints per hand in 2D as .txt files
+
+- 3D ground truth TODO TOFIND 
 
