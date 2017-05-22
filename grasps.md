@@ -32,7 +32,9 @@ Finger can exert a pure torsional moment
 
 - Frictional Coulomb inequality if frictional contact
 
-# Force closure
+# Grasp properties
+
+## Force closure
 
 For any arbitrary wrench it is in equilibrium
 
@@ -42,7 +44,7 @@ Force closure implies that for any arbitrary wrench \w there exists an intensity
 
 Force closure =/=> stability (what happens when perturbation from equilibrium occurs)
 
-# Form closure
+## Form closure
 
 Force closed with frictionless contact:
 
@@ -68,6 +70,15 @@ Set of regions where each finger can be independently placed anywhere without th
 
 Interesting because provides robustness to the grasp in front of positioning errors.
 
+# Grasp quality
+
+Several exist, for instance
+
+- maximal wrench that can be resisted, regardless of direction
+
+- task-specific quality
+
+- associated with hand configuration
 
 # Defintions
 
@@ -80,3 +91,5 @@ Interesting because provides robustness to the grasp in front of positioning err
 {x1 such that there exist x1 such that [x1, x2] belongs to polytope}
 
 [MIT slides for more about polytopes](http://www.mit.edu/~parrilo/cdc03_workshop/05_linear_elimination_2003_12_07_02_screen.pdf)
+
+- includes explanation of Fourrier Moltzkin elimination
