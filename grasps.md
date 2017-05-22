@@ -93,3 +93,15 @@ Several exist, for instance
 [MIT slides for more about polytopes](http://www.mit.edu/~parrilo/cdc03_workshop/05_linear_elimination_2003_12_07_02_screen.pdf)
 
 - includes explanation of Fourrier Moltzkin elimination
+
+# Physics
+
+## Wrench ou torseur (d'actions mécaniques)
+
+At point Pi : 
+{force, torque}_Pi
+
+## Twist
+
+At point Pi : 
+{linear velocity, angular velocity}
