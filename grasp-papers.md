@@ -1,5 +1,13 @@
 # Grasp Papers
 
+## 2013 IEEE Transactions on Robotics
+
+##### [\[1309.2660\]](https://arxiv.org/abs/1309.2660) Data-Driven Grasp Synthesis - A Survey [\[PDF\]](https://arxiv.org/pdf/1309.2660.pdf)     [\[notes\]](1309.2660)
+
+_Jeanette Bohg, Antonio Morales, Tamin Asfour, Danica Kragic_
+
+_read 22/05/2017_
+
 ## 2009 IEEE Transactions on Robotics
 
 ##### [\[ieee-4912336\]](http://ieeexplore.ieee.org/document/4912336/) Computation of Independent Contact Regions for Grasping 3-D Objects [\[PDF\]](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4912336)     [\[notes\]](ieee-4912336)
