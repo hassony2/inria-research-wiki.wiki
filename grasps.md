@@ -17,8 +17,7 @@ Force can be exerted normally and tangentially
 Finger can exert a pure torsional moment
 
 
-# Closure Properties [good link with defs and props](http://www.centropiaggio.unipi.it/sites/default/files/grasp-IJRR95.pdf)
-
+# Closure Properties
 # Equilibrium
 
 
