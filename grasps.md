@@ -73,6 +73,10 @@ Set of regions where each finger can be independently placed anywhere without th
 
 Interesting because provides robustness to the grasp in front of positioning errors.
 
+## Equilibrium
+
+**Equilibrium grasp** : given a set of point fingers p_1 .. p_n in contact with an object with contact normals n_1 ...n_n, there is a frictionless equilibrium grasp if there is a linear combination of the normals the sums to 0 with all coeffs of the linear combination positive and at least one of them not zero.
+
 # Grasp quality
 
 Several exist, for instance
@@ -85,9 +89,19 @@ Several exist, for instance
 
 # Defintions
 
+## Configuration space
+
+**Definition** : refers to the set of reachable positions by a robot's end-effector. 
+
+For a multi-finger robot, with n fingers in the workspaces $W_n \simeq |R^d, i \in [1, n]$ , the configurations space is $W_1 x ... x W_n \simeq (|R^d)^n$
+
+The **free workspace** for each finger is $W_i \ int[O]$ where O is the object to manipulate 
+
+The **configuration space obstacle** is O^M = ${p_1 ... p_n} \in M | \exists p_i \in O$
+
 ## Caging
 
-**Definition**: insures the object will move with the cage (follow), although the object is not immobilized in the cage
+**Definition**: configuration that insures the object will move with the cage (follow), although the object is not immobilized in the cage. Alternative def : configuration in which the mobility of the object is bound.
 
 ## Polytope
 
