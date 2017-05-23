@@ -17,7 +17,7 @@ Force can be exerted normally and tangentially
 Finger can exert a pure torsional moment
 
 
-# Closure Properties
+# Closure Properties [good link with defs and props](http://www.centropiaggio.unipi.it/sites/default/files/grasp-IJRR95.pdf)
 
 # Equilibrium
 
@@ -31,8 +31,6 @@ Finger can exert a pure torsional moment
 - sum of normal forces \ge 0
 
 - Frictional Coulomb inequality if frictional contact
-
-# Grasp properties
 
 ## Force closure
 
