@@ -78,7 +78,7 @@ Interesting because provides robustness to the grasp in front of positioning err
 **Equilibrium grasp** : given a set of point fingers p_1 .. p_n in contact with an object with contact normals n_1 ...n_n, there is a frictionless equilibrium grasp if there is a linear combination of the normals the sums to 0 with all coeffs of the linear combination positive and at least one of them not zero.
 
 
-<==> to force closure ?
+<==> to form closure ?
 
 # Grasp quality
 
