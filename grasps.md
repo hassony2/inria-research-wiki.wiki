@@ -85,6 +85,10 @@ Several exist, for instance
 
 # Defintions
 
+## Caging
+
+**Definition**: insures the object will move with the cage (follow), although the object is not immobilized in the cage
+
 ## Polytope
 
 **Definition** : bounded polyhedron where polyhedron is composed of a finite number of intersections of half-spaces : spaces that can be defined as {Ax <= b}
