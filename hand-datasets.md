@@ -2,7 +2,7 @@
 
 ##### [\[first-person-benchmark-dataset\]](first-person-benchmark-dataset) First-Person Hand Action Benchmark with RGB-D Videos and 3D Hand Pose Annotations [\[PDF\]](https://arxiv.org/pdf/1704.02463.pdf)    [\[project page\]](http://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm)    [\[dataset not available here\]](http://www.iis.ee.ic.ac.uk/~s.yuan14/)    [\[notes\]](first-person-benchmark-dataset)
 
-_Jeannette Bohg, Antonio Morales, Tamim Asfour, Danican Kragic_
+_Guillermo Garcia-Hernando, Shanxin Yuan, Seungryul Baek, Tae-Kyun Kim_
 
 _read xx/05/2017_
 
