@@ -1,39 +1,39 @@
-
-
 # Synthesis
 
-## Analytic approach 
+Benchmark hand pose estimation and action recognition from RGB-D data in ego-centric setting
 
-### force-closure grasps
+No prior 3D model
 
-Properties :
+## New Dataset : Daily Hand-Object Actions Dataset
 
-- dexterous
-- equilibrium
-- stable
-- given dynamic behaviour
+100.000 RGBD annotated with 3D hand poses
 
-Challenges :
-- simplidied models/approximation: Coulom friction/rigid-body modeling
+3D pose acquired using magnetic 6D sensors + inverse kinematics over 21 joint hand model
 
-### Caging
+1175 action samples : 45 categories of hand actions (write, scratch, wash, squeeze,...) manually annotated, 25 objects in 3 scenarios
 
-For 'realistic' grasps
+for 4 objects in 10 actions : 6-D object pose ground truth and mesh
 
-### Limits
+camera on the shoulder
 
-Poor transfer from simulation to reality
+RGB : 1920x1080 (contaminated with magnets and tapes)
+Depth : 640x480
+30 fps
 
-Stability (what happens when small perturbation is applied) not taken into account
+## Pipeline
 
-## Data driven
+## Preprocessing 
 
-Learning discriminative object features to infer suitable grasp configuration
+compensate for anthropomorphic differences by normalizing hand poses (same distance between pairs of joints)
 
-Possibility to use primitives to achieve good but not optimal grasps
+## Network training
 
-### Improvement of good grasp prediction
+- Shallow LSTM
+- Deep LSTM
 
-Look for grasps where neighbours also in force closure
+# Results
 
-Perturbate the system to test for stability and reevaluate the quality of the grasp
+purely depth-based results: poor
+using hand poses produces the best performances with best-performer Gram Matrix and Lie group
+
+Hand object interaction has to be present in training set
