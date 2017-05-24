@@ -21,3 +21,13 @@ _Dimitrios Tzionas, Luca Ballan, Abhilash Srikantha, Pablo Aponte, Marc Pollefey
 
 _read 18/05/2017_
 
+
+## UCI-Ego dataset 2014
+
+##### [\[uci-ego dataset details\]](uci-ego-dataset) First-person pose recognition using egocentric workspaces [\[PDF\]](https://arxiv.org/pdf/1412.0060.pdf) [\[project page\]](http://www.gregrogez.net/research/egovision4health/) 
+
+_Gregory Rogez_
+
+_read xx/05/2017_
+
+
