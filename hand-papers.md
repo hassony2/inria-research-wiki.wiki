@@ -14,6 +14,13 @@
 
 ## 2017 papers
 
+
+#####  [\[arxiv 1702.02447\]](https://arxiv.org/abs/1702.02447)Region Ensemble Network: Improving Convolutional Network for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1702.02447.pdf)    [\[code\]](https://github.com/guohengkai/region-ensemble-network)   [\[notes\]](1702.02447)
+
+_Hengkai Guo, Guijin Wang, Xinghao Chen, Cairong Zhang, Fei Qiao, Huazhong Yang_
+
+_read 29/05/2017_
+
 #####  [\[arxiv 1704.02224\]](https://arxiv.org/abs/1704.02224) Hand3D: Hand Pose Estimation using 3D Neural Network [\[PDF\]](https://arxiv.org/pdf/1704.02224.pdf)    [\[project page\]](http://www.idengxm.com/hand3d/index.html)   [\[notes\]](1704.02224)
 
 _Xiaoming Deng, Shuo Yang, Yinda Zhang, Ping Tan, Liang Chang, Hongan Wang_
