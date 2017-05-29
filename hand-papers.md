@@ -17,7 +17,6 @@
 
 ## 2017 papers
 
-
 #####  [\[arxiv 1702.02447\]](https://arxiv.org/abs/1702.02447)Region Ensemble Network: Improving Convolutional Network for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1702.02447.pdf)    [\[code\]](https://github.com/guohengkai/region-ensemble-network)   [\[notes\]](1702.02447) \*\*state of the art\*\*
 
 
@@ -43,6 +42,16 @@ _read 16/05/2017_
 _Paschalis Panteleris, Antonis Argyros_
 
 _read 22/05/2017_
+
+### CVPR
+
+
+##### [\[arxiv 1704.02612\]](https://arxiv.org/abs/1704.02612) **BigHand2.2M Benchmark: Hand Pose Dataset and State of the Art Analysis** [\[PDF\]](https://arxiv.org/pdf/1704.02612.pdf)     [\[notes\]](1704.02612)
+
+_Shanxin Yuan, Qi Ye, Bjorn Stenger, Siddhand Jain, Tae-Kyun Kim_
+
+_read 12/05/2017_
+
 
 ## 2016 Papers
 
