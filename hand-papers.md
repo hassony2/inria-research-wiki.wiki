@@ -93,6 +93,16 @@ _Aaron Wetzler, Ron Slossberg, Ron Kimmel_
 
 _read 19/05/2017_
 
+### CVPR 
+
+##### [\[ieee-7298683\]](https://www.researchgate.net/publication/308823615_Cascaded_hand_pose_regression) Cascaded Hand Pose Regression [\[PDF\]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Sun_Cascaded_Hand_Pose_2015_CVPR_paper.pdf)  [\[notes\]](ieee-7298683) [\[dataset MSRA\]](https://www.dropbox.com/s/bmx2w0zbnyghtp7/cvpr15_MSRAHandGestureDB.zip?dl=0) 
+
+_Xiao Sun, Yichen Wei, Shuang Liang, Xiaoou Tang, Jian Sun_
+
+_read 29/05/2017_
+
+
+
 ### CVWW (computer vision winter workshop)
 
 ##### [\[1502.06807\]](https://arxiv.org/abs/1502.06807) Hands Deep in Deep Learning for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1502.06807.pdf)  [\[code\]](https://github.com/moberweger/deep-prior) [\[notes\]](1502.06807)
