@@ -33,9 +33,9 @@ _Paschalis Panteleris, Antonis Argyros_
 
 _read 22/05/2017_
 
-# 2016 Papers
+## 2016 Papers
 
-## ECCV
+### ECCV
 
 ##### [\[arxiv 1610.04889\]](https://arxiv.org/abs/1610.04889) **Real-time Joint Tracking of a Hand Manipulating an Object from RGB-D Input** [\[PDF\]](https://arxiv.org/pdf/1610.04889v1.pdf) [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/) [\[dataset\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm)    [\[notes\]](1610.04889)
 
@@ -43,7 +43,7 @@ _Srinath Sridhar, Franziska Mueller, Michael Zollhöfer, Dan Casas, Antti Oulasv
 
 _read 16/05/2017_
 
-## CGI (Computer Graphics International)
+### CGI (Computer Graphics International)
 
 ##### [\[acm 2949044\]](http://dl.acm.org/citation.cfm?id=2949044) Efficient 3D Hand Tracking in Articulation Subspaces for the Manipulation of Virtual Objects [\[PDF\]](http://delivery.acm.org/10.1145/2950000/2949044/p33-park.pdf?ip=128.93.66.15&id=2949044&acc=ACTIVE%20SERVICE&key=7EBF6E77E86B478F%2EB15F670AD7AA56AD%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=937465001&CFTOKEN=61601009&__acm__=1495020619_174e75ffc5969ea5f291a4ac31e5beb4) [\[notes\]](acm-2949044)
 
@@ -51,7 +51,7 @@ _Gabyong Park, Antonis Argyros, Woontack Woo_
 
 _read 16/05/2017_
 
-## ICCV
+### ICCV
 
 ##### [\[ieee 7410800\]](http://ieeexplore.ieee.org/document/7410800/) Understanding Everyday Hands in Action from RGB-D Images [\[PDF\]](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7410800) [\[notes\]](ieee-7410800)
 
@@ -59,7 +59,7 @@ _Gregory Rogez, James S. Supancic, Deva Ramanan_
 
 _read 11/05/2017_
 
-## IJCV
+### IJCV
 
 ##### [\[arxiv 1506.02178\]](https://arxiv.org/abs/1506.02178) Capturing Hands in Action using Discriminative Salient Points and Physics Simulation [\[PDF\]](https://arxiv.org/pdf/1506.02178.pdf) [\[project page\]](http://files.is.tue.mpg.de/dtzionas/Hand-Object-Capture/) [\[notes\]](1506.02178)
 
@@ -67,7 +67,7 @@ _Dimitrios Tzionas, Luca Ballan, Abhilash Srikantha, Pablo Aponte, Marc Pollefey
 
 _read 18/05/2017_
 
-## Robotics: Science and Systems
+### Robotics: Science and Systems
 
 ##### [rss 001] Understanding Hand-Object Manipulation with Grasp Types and Object Attributes  [\[PDF\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/pubs/Cai_RSS2016.pdf)  [\[project page\]](http://www.hci.iis.u-tokyo.ac.jp/~cai-mj/grasp_object.html) [\[notes\]](rss-001)
 
