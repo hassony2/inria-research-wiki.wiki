@@ -1,5 +1,7 @@
 -- template --
 ##### [\[id\]]() TITLE [\[PDF\]]()    [\[project page\]]()    [\[dataset\]]()    [\[notes\]]()
+
+ \*\*state of the art\*\*
 -- template --
 
 ## Table of Contents
@@ -15,7 +17,8 @@
 ## 2017 papers
 
 
-\*\* state of the art \*\* #####  [\[arxiv 1702.02447\]](https://arxiv.org/abs/1702.02447)Region Ensemble Network: Improving Convolutional Network for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1702.02447.pdf)    [\[code\]](https://github.com/guohengkai/region-ensemble-network)   [\[notes\]](1702.02447)
+#####  [\[arxiv 1702.02447\]](https://arxiv.org/abs/1702.02447)Region Ensemble Network: Improving Convolutional Network for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1702.02447.pdf)    [\[code\]](https://github.com/guohengkai/region-ensemble-network)   [\[notes\]](1702.02447) \*\*state of the art\*\*
+
 
 _Hengkai Guo, Guijin Wang, Xinghao Chen, Cairong Zhang, Fei Qiao, Huazhong Yang_
 
