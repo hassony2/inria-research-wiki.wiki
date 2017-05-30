@@ -79,6 +79,14 @@ _Gregory Rogez, James S. Supancic, Deva Ramanan_
 
 _read 11/05/2017_
 
+### IJCAI
+
+##### [\[arxiv 1606.06854\]](https://arxiv.org/abs/1606.06854) Model-based deep hand pose estimation [\[PDF\]](https://arxiv.org/pdf/1606.06854.pdf) [\[code\]](https://github.com/xingyizhou/DeepModel) [\[notes\]](1606.06854)
+
+_Xingyi Zhou, Qingfu Wan, Zhang Wei, Xiangyang Xue, Yichen Wei_
+
+_read 30/05/2017_
+
 ### IJCV
 
 ##### [\[arxiv 1506.02178\]](https://arxiv.org/abs/1506.02178) Capturing Hands in Action using Discriminative Salient Points and Physics Simulation [\[PDF\]](https://arxiv.org/pdf/1506.02178.pdf) [\[project page\]](http://files.is.tue.mpg.de/dtzionas/Hand-Object-Capture/) [\[notes\]](1506.02178)
