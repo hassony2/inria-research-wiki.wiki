@@ -8,7 +8,7 @@ _read xx/05/2017_
 
 ## Dexter + Object 2016
 
-#####  [\[dexter-object-dataset\]](dexter-object-dataset) Dexter+Object [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm) 
+#####  [\[dexter-object-dataset\]](dexter-object-dataset) Dexter+Object [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm) \[notes on paper\](1610.04889)
 
 _Srinath Sridhar, and Franziska  Mueller, Michael Zollhoefer, Dan Casas, Antti Oulasvirta, Christian Theobalt_
 
