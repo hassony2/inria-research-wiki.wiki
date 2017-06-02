@@ -45,3 +45,24 @@ Based on 92 landmarks, estimates directly 3D pose (from 2D to 3D)
 # Definitions
 
 silhouette : all pixels belonging to body projection
+
+## 2016
+
+
+##### [\[arxiv 1605.05180\]](https://arxiv.org/abs/1605.05180) Structured Prediction of 3D Human Pose with Deep Neural Networks [\[PDF\]](https://arxiv.org/pdf/1605.05180.pdf) 
+
+_Bugra Tekin, Isinsu Katircioglu, Mathieu Salzmann, Vincent Lepetit, Pascal Fua_
+
+# Synthesis 
+
+Train an overcomplete encoder-decoder network and then use other CNN to predict the encoded vector, then decode.
+
+The prediction + decoding structure is finetuned for pose estimation.
+
+## Autoencoder
+
+Trained on a denoising task
+
+# Results
+
+State of the art on Human3.6m
