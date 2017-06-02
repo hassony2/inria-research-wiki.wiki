@@ -6,6 +6,15 @@ _Guillermo Garcia-Hernando, Shanxin Yuan, Seungryul Baek, Tae-Kyun Kim_
 
 _read xx/05/2017_
 
+## Dexter + Object 2016
+
+#####  [\[dexter-object-dataset\]](dexter-object-dataset) Dexter+Object [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm) 
+
+_Srinath Sridhar, and Franziska  Mueller, Michael Zollhoefer, Dan Casas, Antti Oulasvirta, Christian Theobalt_
+
+_read xx/05/2017_
+
+
 ## NYU dataset 2014
 
 ##### [\[nyu dataset details\]](nyu-dataset) Real-Time Continuous Pose Recovery of Human Hands Using Convolutional Networks [\[PDF\]](http://cims.nyu.edu/~tompson/others/TOG_2014_paper_PREPRINT.pdf)    [\[project page\]](http://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm)    [\[dataset\]](http://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm#download)    [\[notes\]](nyu-dataset)
@@ -30,11 +39,7 @@ _Gregory Rogez_
 
 _read xx/05/2017_
 
-##  [\[dexter-object-dataset\]](dexter-object-dataset) Dexter+Object [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm) 
 
-_Srinath Sridhar, and Franziska  Mueller, Michael Zollhoefer, Dan Casas, Antti Oulasvirta, Christian Theobalt_
-
-_read xx/05/2017_
 
 
 
