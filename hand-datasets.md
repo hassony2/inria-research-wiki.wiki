@@ -30,4 +30,11 @@ _Gregory Rogez_
 
 _read xx/05/2017_
 
+##  [\[dexter-object-dataset\]](dexter-object-dataset) Dexter+Object [\[project page\]](http://handtracker.mpi-inf.mpg.de/projects/RealtimeHO/dexter+object.htm) 
+
+_Srinath Sridhar, and Franziska  Mueller, Michael Zollhoefer, Dan Casas, Antti Oulasvirta, Christian Theobalt_
+
+_read xx/05/2017_
+
+
 
