@@ -8,6 +8,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
 
+##### [action recognition papers](action-papers) for a list of annotated papers that focus on action recognition and localization in videos
+
 ##### [grasp papers](grasp-papers) for papers that focus on grasps (usually robotics approach)
 
 ### Personal notes
