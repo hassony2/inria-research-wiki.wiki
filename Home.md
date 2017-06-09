@@ -26,6 +26,8 @@ Notes on various subjects linked to my research
 
 ##### [hand datasets](hand-datasets) for links to hand datasets, associated web pages and papers
 
+##### [action datasets](action-datasets) for information about datasets that focus on human action recognition
+
 ### Ideas
 
 ##### [ideas](ideas) for random thoughts and ideas on the subject
