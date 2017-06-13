@@ -2,6 +2,8 @@
 
 ##### [\[jmlr-dropout\]](http://jmlr.org/papers/v15/srivastava14a.html) Dropout: A Simple Way to Prevent Neural Networks from Overfitting [\[PDF\]](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf) [\[notes\]](jmlr-dropout)
 
+_Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, Ruslan Salakhutdinov_
+
 # Objective
 
 Prevent feature co-adaptation (several neurons working together to detect the same pattern while only one of them would be sufficient)
