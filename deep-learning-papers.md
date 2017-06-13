@@ -6,6 +6,8 @@
 
 ##### [\[jmlr-dropout\]](http://jmlr.org/papers/v15/srivastava14a.html) Dropout: A Simple Way to Prevent Neural Networks from Overfitting [\[PDF\]](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf) [\[notes\]](jmlr-dropout)
 
+_Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, Ruslan Salakhutdinov_
+
 ### Batchnorm
 
 #### Journal of Machine Learning Research 2014
