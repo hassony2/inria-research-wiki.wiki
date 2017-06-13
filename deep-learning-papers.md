@@ -5,3 +5,12 @@
 #### Journal of Machine Learning Research 2014
 
 ##### [\[jmlr-dropout\]](http://jmlr.org/papers/v15/srivastava14a.html) Dropout: A Simple Way to Prevent Neural Networks from Overfitting [\[PDF\]](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf) [\[notes\]](jmlr-dropout)
+
+### Batchnorm
+
+#### Journal of Machine Learning Research 2014
+
+##### [\[jmlr-batchnorm\]](https://arxiv.org/abs/1502.03167) Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift [\[PDF\]](https://arxiv.org/pdf/1502.03167.pdf) [\[notes\]](jmlr-batchnorm)
+
+_Sergey Ioffe, Christian Szegedy_
+
