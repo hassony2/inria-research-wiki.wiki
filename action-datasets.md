@@ -1,5 +1,6 @@
 ## Action recognition/localization datasets
 
+##### [\[BEOI dataset\]](beoi-dataset) Bristol Egocentric Object Interactions Dataset 2014 [\[project page\]](https://www.cs.bris.ac.uk/~damen/BEOID/)
 
 ##### [ADL dataset](adl-dataset) [project page](http://people.csail.mit.edu/hpirsiav/codes/ADLdataset/adl.html) 2012
 
