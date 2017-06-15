@@ -14,9 +14,11 @@ _Srinath Sridhar, and Franziska  Mueller, Michael Zollhoefer, Dan Casas, Antti O
 
 _read xx/05/2017_
 
-## EgoHands dataset
+## EgoHands dataset 2015
 
 ##### [\[ego hands details\]](egohands-dataset)Lending A Hand: Detecting Hands and Recognizing Activities in Complex Egocentric Interactions [\[PDF\]](vision.soic.indiana.edu/papers/egohands2015iccv.pdf)    [\[project page\]](http://vision.soic.indiana.edu/projects/egohands/)    [\[dataset\]](http://vision.soic.indiana.edu/projects/egohands/)    [\[notes\]](egohands-dataset)
+
+_Sven Bambach, Stefan Lee, David J. Crandall, Chen Yu_
 
 ## NYU dataset 2014
 
