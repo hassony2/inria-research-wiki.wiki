@@ -11,4 +11,6 @@ Following recipes (which are available)
 
 44 action classes (open_fridge, ...) annotated at frame level
 
+1958 action instances
+
 24 fps
