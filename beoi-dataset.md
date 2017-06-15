@@ -9,4 +9,4 @@ High level instructions (example : "Use the treadmill and the bicycle next to it
 
 5Gb
 
-(50K frames ?)
+(50K RGB frames (rougly estimated from  average frame number))
