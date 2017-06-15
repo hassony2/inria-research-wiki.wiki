@@ -7,6 +7,8 @@ seven meal-preparation activities, each performed by 4 to 6 subjects
 
 American Breakfast, Pizza, Snack, Greek Salad, Pasta Salad, Turkey Sandwich and Cheese Burger
 
+Following recipes (which are available)
+
 44 action classes (open_fridge, ...) annotated at frame level
 
 24 fps
