@@ -14,3 +14,4 @@
 11 action classes viz., ‘close’, ‘pour’, ‘open’, ‘spread’, ‘scoop’, ‘take’, ‘fold’, ‘shake’, ‘put’, ‘stir’, and ‘background’.
 
 annotation of objects present in sequence (coffee, cup, hotdog, ...) without any temporal and spatial information beyond that.
+
