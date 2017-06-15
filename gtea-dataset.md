@@ -2,7 +2,7 @@
 
 **Egocentric**
 
-31k RGB frames
+31k **RGB** frames
 
 30 fps, 1280x720 pixels (GoPro)
 7 types of daily activities, each performed by 4 different subjects
