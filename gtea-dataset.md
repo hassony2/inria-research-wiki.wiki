@@ -1,4 +1,4 @@
-##### [GTEA dataset](gtea-dataset) [project page](http://ai.stanford.edu/~alireza/GTEA/) 2011
+##### [GTEA dataset](gtea-dataset) [project page](http://ai.stanford.edu/~alireza/GTEA/) 2011 [\[download link\]](http://cbi.gatech.edu/fpv/)
 
 **Egocentric**
 
