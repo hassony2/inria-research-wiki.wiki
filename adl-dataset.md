@@ -1,6 +1,6 @@
 
 ##### [ADL dataset](adl-dataset) [project page](http://people.csail.mit.edu/hpirsiav/codes/ADLdataset/adl.html) 2012
-1 million frames
+1 million **RGB** frames
 
 20 subjects performing 18 daily life activities
 
