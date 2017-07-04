@@ -15,3 +15,5 @@
 
 annotation of objects present in sequence (coffee, cup, hotdog, ...) without any temporal and spatial information beyond that.
 
+Provides hand masks (segmentation)
+
