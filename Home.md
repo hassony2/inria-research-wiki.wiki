@@ -12,6 +12,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [grasp papers](grasp-papers) for papers that focus on grasps (usually robotics approach)
 
+##### [segmentation papers](segmentation-papers) for a list of annotated papers that focus on semantic segmentation
+
 ##### [deep learning papers](deep-learning-papers) for a list of annotated papers that focus on broad aspects of deep learning (SGD, techniques such as dropout, batchnorm...)
 
 ### Personal notes
