@@ -12,6 +12,8 @@ This is also equivalent to adding 0 in the filters for all places where the inpu
 
 # Deconvolutions
 
+Better name : *Transposed convolutions*
+
 Here the idea is to upsample an initial layer, and therefore we spread the input by padding them with zeros and then apply a standard convolution (with strides of 1) on the resulting input representation.
 
 In the [original paper](https://arxiv.org/pdf/1311.2901.pdf) that introduced them, transposed convolutions were transposed versions of corresponding convolution from an encoding part of the network (while the transposed filters were part of the decoder part of the network)
@@ -19,3 +21,5 @@ In the [original paper](https://arxiv.org/pdf/1311.2901.pdf) that introduced the
 As we can see in the illustration, if the stride is more then one, upsampling occurs.
 
 [[https://raw.githubusercontent.com/vdumoulin/conv_arithmetic/master/gif/padding_strides_transposed.gif|alt=strides]]
+
+Unlike dilated convolutions, which have same output size as input size (if input borders are properly padded) "deconvolution" layers actually produce upsampling (larger input then output)
