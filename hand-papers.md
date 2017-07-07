@@ -1,10 +1,3 @@
--- template --
-##### [\[id\]]() TITLE [\[PDF\]]()    [\[project page\]]()    [\[dataset\]]()    [\[notes\]]()
-
- \*\*state of the art\*\*
-
--- template --
-
 ## Table of Contents
  - [Papers](#papers)
     - [2017](#2017-papers)
