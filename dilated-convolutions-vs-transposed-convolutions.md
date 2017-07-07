@@ -3,7 +3,7 @@
 Called "à trous" convolutions in the [DeepLab](1606.00915) semantic segmentation paper, but mostly referred to as dilated convolutions.
 
 
-The goal of this layer is to **increase the size of the receptive** field (input activations that are used to compute a given output) **without** using downsampling (in order to preserve local information).
+The goal of this layer is to **increase the size of the receptive** field (input activations that are used to compute a given output) **without** using downsampling (in order to preserve local information). Increasing the size of the receptive field allows to use more context (information spatially further away).
 
 
 The idea is to spread the input images and fill the added pixels with zeros, and then compute a convolution. 
