@@ -12,7 +12,7 @@ This is also equivalent to adding 0 in the filters for all places where the inpu
 
 # Deconvolutions
 
-Better name : *Transposed convolutions*
+Better name : **Transposed convolutions**
 
 Here the idea is to upsample an initial layer, and therefore we spread the input by padding them with zeros and then apply a standard convolution (with strides of 1) on the resulting input representation.
 
