@@ -1,4 +1,4 @@
-
+# Papers
 
 ### Dropout
 
@@ -16,3 +16,11 @@ _Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, Ruslan Sal
 
 _Sergey Ioffe, Christian Szegedy_
 
+
+# Notes
+
+## Convolutions
+
+### Dilated convolutions
+
+[about dilated convolutions](dilated-convolutions)
