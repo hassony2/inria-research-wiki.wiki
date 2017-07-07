@@ -2,6 +2,10 @@
 
 Called "à trous" convolutions in the [DeepLab](1606.00915) semantic segmentation paper, but mostly referred to as dilated convolutions.
 
+
+The goal of this layer is to **increase the size of the receptive** field (input activations that are used to compute a given output) **without** using downsampling (in order to preserve local information).
+
+
 The idea is to spread the input images and fill the added pixels with zeros, and then compute a convolution. 
 
 [[https://github.com/vdumoulin/conv_arithmetic/blob/master/gif/dilation.gif|alt=dilatationconv]]
@@ -14,7 +18,7 @@ This is also equivalent to adding 0 in the filters for all places where the inpu
 
 Better name : **Transposed convolutions**
 
-Here the idea is to upsample an initial layer, and therefore we spread the input by padding them with zeros and then apply a standard convolution (with strides of 1) on the resulting input representation.
+Here the idea is to **upsample** an initial layer, and therefore we spread the input by padding them with zeros and then apply a standard convolution (with strides of 1) on the resulting input representation.
 
 In the [original paper](https://arxiv.org/pdf/1311.2901.pdf) that introduced them, transposed convolutions were transposed versions of corresponding convolution from an encoding part of the network (while the transposed filters were part of the decoder part of the network)
 
