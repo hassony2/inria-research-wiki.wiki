@@ -27,4 +27,4 @@ _Sergey Ioffe, Christian Szegedy_
 
 ## Loss functions
 
-[about softmax](softmax)
+[about loss functions](loss-functions)
