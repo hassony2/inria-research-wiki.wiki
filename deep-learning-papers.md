@@ -24,3 +24,7 @@ _Sergey Ioffe, Christian Szegedy_
 ### Dilated convolutions
 
 [about dilated convolutions](dilated-convolutions)
+
+## Loss functions
+
+[about softmax]
