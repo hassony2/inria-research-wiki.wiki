@@ -23,7 +23,7 @@ _Sergey Ioffe, Christian Szegedy_
 
 ### Dilated convolutions
 
-[about dilated convolutions and transposed convolutions](dilated convolutions vs transposed convolutions)
+[about dilated convolutions and transposed convolutions](dilated-convolutions-vs-transposed-convolutions)
 
 ## Loss functions
 
