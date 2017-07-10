@@ -5,7 +5,7 @@ Called "à trous" convolutions in the [DeepLab](1606.00915) semantic segmentatio
 
 The goal of this layer is to **increase the size of the receptive** field (input activations that are used to compute a given output) **without** using downsampling (in order to preserve local information). Increasing the size of the receptive field allows to use more context (information spatially further away).
 
-The output ois therefore more dense then when we use convolutions and downsampling.
+The output is therefore more dense then when we use convolutions and downsampling. The feature maps have actually the same size as the input features (except for border discarding in case where we don't use padding)
 
 The idea is to spread the input images and fill the added pixels with zeros, and then compute a convolution. 
 
