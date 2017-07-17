@@ -2,10 +2,9 @@
 
 ##### [\[multi-view-3d-hand-pose-dataset\]](multi-view-3d-hand-pose-dataset) First-Person Hand Action Benchmark with RGB-D Videos and 3D Hand Pose Annotations [\[PDF\]](https://arxiv.org/pdf/1707.03742.pdf)    [\[project page\]](http://www.rovit.ua.es/dataset/mhpdataset/)    [\[notes\]](multi-view-3d-hand-pose-dataset)
 
-_Guillermo Garcia-Hernando, Shanxin Yuan, Seungryul Baek, Tae-Kyun Kim_
+_Francisco Gomez-Donoso, Sergio Orts-Escolano, Miguel Cazorla_
 
 _read 17/07/2017_
-
 
 ## First-Person Hand Action Benchmark 2017
 
