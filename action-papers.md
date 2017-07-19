@@ -22,6 +22,6 @@ _Minghuang Ma, Haoqi Fan, Kris M Kitani_
 
 ##### [\[IEEE 7298625\]](http://ieeexplore.ieee.org/document/7298625/) Delving into egocentric actions [\[project page\]](http://cvit.iiit.ac.in/research/projects/cvit-projects/first-person-action-recognition) [\[PdF\]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Li_Delving_Into_Egocentric_2015_CVPR_paper.pdf) [\[notes\]](ieee-7298625)
 
-_Yin Li, Zhefan Ye, James M. Rehg _
+_Yin Li, Zhefan Ye, James M. Rehg_
 
 _read 19/07/2017_
