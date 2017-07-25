@@ -1,3 +1,13 @@
+## 2017
+
+### Arxiv Papers
+
+##### [\[Arxiv 1705.02953\]](https://arxiv.org/abs/1705.02953)Temporal Segment Networks for Action Recognition in Videos [\[project page\]](http://cvit.iiit.ac.in/research/projects/cvit-projects/first-person-action-recognition) [\[PdF\]](https://arxiv.org/pdf/1705.02953.pdf) [\[code (caffe)\]](https://github.com/yjxiong/temporal-segment-networks/) [\[notes\]](1705.02953)
+
+_Limin Wang, Yuanjun Xiong, Zhe Wang, Yu Qiao, Dahua Lin, Xiaoou Tang, Luc Van Gool_
+
+_read 25/07/2017_
+
 ## 2016
 
 ### Arxiv Papers
