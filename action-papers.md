@@ -35,3 +35,14 @@ _Minghuang Ma, Haoqi Fan, Kris M Kitani_
 _Yin Li, Zhefan Ye, James M. Rehg_
 
 _read 19/07/2017_
+
+# 2014
+
+## NIPS
+
+
+##### [\[ACM 2968890\]](http://dl.acm.org/citation.cfm?id=2968890)Two-Stream Convolutional Networks for Action Recognition in Videos [\[PdF\]](http://papers.nips.cc/paper/5353-two-stream-convolutional-networks-for-action-recognition-in-videos.pdf) [\[notes\]](acm-2968890)
+
+_Karen Simonyan, Andrew Zisserman_
+
+_read 28/07/2017_
