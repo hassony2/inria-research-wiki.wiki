@@ -1,3 +1,9 @@
+## UCI-EGO 2014
+
+##### [\[uci-ego dataset details\]](uci-ego-dataset) First-person pose recognition using egocentric workspaces [\[PDF\]](https://arxiv.org/pdf/1412.0060.pdf) [\[project page\]](http://www.gregrogez.net/research/egovision4health/) [download link](http://pascal.inrialpes.fr/data2/grogez/UCI-EGO/UCI-EGO.tar.gz)
+
+
+
 a bit under 300 frames
 
 rgb and depth
