@@ -4,17 +4,21 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ### Papers
 
-##### [hand papers](hand-papers) for a list of annotated papers that focus on hands (hand pose estimation, hand tracking, grasp recognition, ...)  
-
-##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
 
 ##### [action recognition papers](action-papers) for a list of annotated papers that focus on action recognition and localization in videos
 
+##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
+
+##### [deep learning papers](deep-learning-papers) for a list of annotated papers that focus on broad aspects of deep learning (SGD, techniques such as dropout, batchnorm...)
+
+##### [domain adaptation papers](domain-adaptation-papers) with a focus on synthetic to real images domain adaptation
+
 ##### [grasp papers](grasp-papers) for papers that focus on grasps (usually robotics approach)
+
+##### [hand papers](hand-papers) for a list of annotated papers that focus on hands (hand pose estimation, hand tracking, grasp recognition, ...)  
 
 ##### [segmentation papers](segmentation-papers) for a list of annotated papers that focus on semantic segmentation
 
-##### [deep learning papers](deep-learning-papers) for a list of annotated papers that focus on broad aspects of deep learning (SGD, techniques such as dropout, batchnorm...)
 
 ### Personal notes
 
