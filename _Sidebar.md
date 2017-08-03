@@ -1,8 +1,11 @@
-##### [hand papers](hand-papers) 
+[hand papers](hand-papers) 
 
-##### [body papers](body-papers)
-##### [action recognition papers]
+[body papers](body-papers)
 
-##### [grasp papers](grasp-papers) 
-##### [segmentation papers](segmentation-papers)
-##### [deep learning papers](deep-learning-papers) 
+[action recognition papers](action-recognition-papers)
+
+[grasp papers](grasp-papers) 
+
+[segmentation papers](segmentation-papers)
+
+[deep learning papers](deep-learning-papers) 
