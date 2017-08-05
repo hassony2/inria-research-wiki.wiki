@@ -4,7 +4,7 @@
 
 ## ICLR
 
-##### [\[arxiv 1412.6572\]](https://arxiv.org/abs/1412.6572) Explaining and Harnessing Adversarial Examples [\[PDF\]](https://arxiv.org/pdf/1412.6572.pdf) \[code to be published\] [\[notes\]](1412.6572)
+##### [\[arxiv 1412.6572\]](https://arxiv.org/abs/1412.6572) Explaining and Harnessing Adversarial Examples [\[PDF\]](https://arxiv.org/pdf/1412.6572.pdf) [\[notes\]](1412.6572)
 
 _Ian J. Goodfellow, Jonathon Shlens, Christian Szegedy_
 
