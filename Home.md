@@ -4,9 +4,9 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ### Papers
 
-##### [adverserial papers](adverserial-papers) that focus on adverserial examples and adverserial training
-
 ##### [action recognition papers](action-papers) for a list of annotated papers that focus on action recognition and localization in videos
+
+##### [adverserial papers](adverserial-papers) that focus on adverserial examples and adverserial training
 
 ##### [body papers](body-papers) for a list of annotated papers that focus on the whole human body
 
