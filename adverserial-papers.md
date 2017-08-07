@@ -1,5 +1,15 @@
 # Adverserial papers
 
+# 2017
+
+## ICML
+
+##### [\[arxiv 1704.08847\]](https://arxiv.org/abs/1704.08847) Parseval Networks: Improving Robustness to Adversarial Examples [\[PDF\]](https://arxiv.org/pdf/1704.08847.pdf) [\[notes\]](1704.08847)
+
+_Moustapha Cisse, Piotr Bojanowski, Edouard Grave, Yann Dauphin, Nicolas Usunier_
+
+_read 07/08/2017_
+
 # 2015
 
 ## ICLR
