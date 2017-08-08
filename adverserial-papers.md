@@ -2,11 +2,18 @@
 
 # 2017
 
+
 ## Arxiv
 
 ##### [\[arxiv 1707.05373\]](https://arxiv.org/abs/1707.05373) Houdini : Fooling Deep Structured Prediction Models [\[PDF\]](https://arxiv.org/pdf/1707.05373.pdf) [\[notes\]](1707.05373)
 
 _Moustapha Cisse, Yossi Adi, Joseph Keshet_
+
+_read 08/08/2017_
+
+##### [\[arxiv 1707.07397\]](https://arxiv.org/abs/1707.07397) Synthesizing Robust Adversarial Examples [\[PDF\]](https://arxiv.org/pdf/1707.07397.pdf) [\[notes\]](1707.07397)
+
+_Anish Athalye, Ilya Sutskever_
 
 _read 08/08/2017_
 
