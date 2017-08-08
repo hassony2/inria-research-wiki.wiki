@@ -1,8 +1,9 @@
 ## Vision
 
-- multi-scale adverserial examples (better transfer to physical world ?) (optimize different levels of the pyramid? change label depending on scale ?)
-
-- resilient to homographies (plan deformation, several point of view)
+- Resistance to more complex and 'real world' transformations
+    - multi-scale adverserial examples (better transfer to physical world ?) (optimize different levels of the pyramid? change label depending on scale ?)
+    - resilient to homographies (plan deformation, several point of view)
+    - resistance to transforms to even more complex transforms that match 3D deformations mapped into 2D
 
 ## Noise in attacks
 
