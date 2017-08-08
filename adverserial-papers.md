@@ -18,6 +18,12 @@ _Yanpei Liu, Xinyun Chen, Chang Liu, Dawn Song_
 
 _read 06/08/2017_
 
+##### [\[arxiv 1607.02533\]](https://arxiv.org/abs/1607.02533) Adverserial examples in the physical world [\[PDF\]](https://arxiv.org/pdf/1607.02533.pdf) [\[notes\]](1607.02533)
+
+_Alexey Kurakin, Ian Goodfellow, Samy Bengio_
+
+_read 08/08/2017_
+
 # 2015
 
 ## ICLR
