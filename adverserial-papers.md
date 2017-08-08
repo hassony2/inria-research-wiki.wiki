@@ -1,4 +1,4 @@
-# Adverserial papers
+# Adverserial papers and [some ideas](adverserial-ideas)
 
 # 2017
 
