@@ -2,6 +2,14 @@
 
 # 2017
 
+## Arxiv
+
+##### [\[arxiv 1707.05373\]](https://arxiv.org/abs/1707.05373) Houdini : Fooling Deep Structured Prediction Models [\[PDF\]](https://arxiv.org/pdf/1707.05373.pdf) [\[notes\]](1707.05373)
+
+_Moustapha Cisse, Yossi Adi, Joseph Keshet_
+
+_read 08/08/2017_
+
 ## ICML
 
 ##### [\[arxiv 1704.08847\]](https://arxiv.org/abs/1704.08847) Parseval Networks: Improving Robustness to Adversarial Examples [\[PDF\]](https://arxiv.org/pdf/1704.08847.pdf) [\[notes\]](1704.08847)
