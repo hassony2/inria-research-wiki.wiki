@@ -10,3 +10,8 @@
 - "patterned" noise 
     - random noise doesn't impact activation in expectation (because of linearity)
     - instead of random noise target local patterns that are susceptible to disrupt the activations of convolutions
+
+## Black box attacks
+
+- gain knowledge by querying on synthesized dataset (based on [Transferability in Machine Learning: from Phenomena to
+Black-Box Attacks using Adversarial Samples](https://arxiv.org/pdf/1605.07277.pdf))
