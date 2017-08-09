@@ -31,3 +31,7 @@ C(y, y_hat) = - \sum_i y_i log(y_hat_i)
 KL(y, y_hat) =  cross_entropy(y, y_hat) - entropy(y)
 
 Minimizing KL is the same as minimizing cross_entropy
+
+It is the same as maximizing the likelyhood (or minimizing the negative log likelyhood)
+
+\Product_{(x, y)} P(x,y | theta)
