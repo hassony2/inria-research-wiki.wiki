@@ -11,19 +11,21 @@ _Sergey Ioffe, Christian Szegedy_
 
 ## Why do we need it ?
 
-If intermediate outputs of layers chage in distribution, it messes up the following layers 
+If intermediate outputs of layers change in distribution, it messes up the following layers, as the inputs to those layers change in distribution, and therefore the layer has troubles learning a relevant representation of the activations.
 
-==> need away to normalize the intermediary distributions to improve learning of later layers
+We therefore need a way to normalize the intermediary distributions to improve the learning possibilities of later layers.
 
-Solution : normalization step that fixes the means and variances of the layer inputs
+One solution could be a normalization step that fixes the means and variances of the layer inputs
 
-But problem : normalizations would need to be done over all the training set + back propagated which is timely 
-Simplifications : **each scalar feature es independentrly whitened**
+But this solution has a shortcoming : normalizations would need to be done over all the training set and then back propagated, which is time consuming ! 
 
-=> Allows for higher learning rates
-=> Reduces need for dropout
+Simplifications : **each scalar feature es independently whitened**
 
-But we also need to **restore the feature's representation power**, and make sure that the transformation inserted can represent the identity transform.
+This has the following advantages
+- it allows for higher learning rates
+- it Reduces need for dropout
+
+We also need to **restore the feature's representation power**, and make sure that the transformation inserted can represent the identity transform. (the will to be able to represent the identity transform comes from the fact that we want the network to be able to choose the identity transform, and thus no modifications, if this is optimal)
 
 Therefore, a pair of parameters is introduced to **shift and scale the normalized value**. (affine transform) 
 
@@ -31,7 +33,7 @@ This pair of parameters is learned.
 
 This step can represent the identity transform by setting the scaling to the std and the shift to the mean. If it were the optimal thing to do, the shift-scale output can be the same as the input.
 
-The scaled and shifted value are passed to the next network layers.
+The scaled and shifted values are passed to the next network layers.
 
 Using the whole dataset to perform normalization would be impractical, therefore we estimate the mean and variance of the activations for each mini-batch.
 
@@ -41,12 +43,12 @@ Using the whole dataset to perform normalization would be impractical, therefore
 
 ## What about inference ?
 
-During the inference stage, the normalization of the activations should not depend on the mini-batches statistics. (the output should be deterministically determined by the input)
+During the inference stage, the normalization of the activations should not depend on the mini-batch's statistics. (the output should be deterministically determined by the input)
 Therefore, we use the normalization using the entire population (we therefore scale and shift the activations to normalize according to the activations for the entire training set).
 
 This normalization shift + scaling can be combined with the learned shift + scaling to produce **a single linear transform** which **replaces the batch-norm layer at inference time**.
 
-The variance is estimated using the unbiased variance estimate Var[x] = E[sigma^2]m/(m-1) where sigma is the variance of the activations in the mini-batch and m is the size of the mini-batch. (The gloabl variance is estimated by taking the unbiased expectation of the variances of several mini-batches). The mean is also estimated from the expectation of the mean of several mini-batches.
+The variance is estimated using the unbiased variance estimate Var[x] = E[sigma^2]m/(m-1) where sigma is the variance of the activations in the mini-batch and m is the size of the mini-batch. (The global variance is estimated by taking the unbiased expectation of the variances of several mini-batches). The mean is also estimated from the expectation of the mean of several mini-batches.
 
 ## Where to put your BN layer
 
@@ -56,14 +58,16 @@ The Batchnorm transform is placed **before the non-linearity** because adding it
 
 For **convolutional layers** we want different features of the same **feature map to be normalized the same way** accross locations. To achieve this, we jointly normalize all the activations in a minibatch over these features at various spatial locations.
 
+For 3d convolutional layers, the same observation applies but with regards to spatio-temporal features.
+
 ## Stabilization of parameter growth during Gradient Descent
 
-BatchNorm is largely unaffected by the scale of the parameters of the previous linear layer (multiplication of all the linear parameters by a scale factor _a_). (scaling doesn't affect the forward pass, nor the gradient of the BN output with regard to the initial input).
+BatchNorm is largely unaffected by the scale of the parameters of the previous linear layer (multiplication of all the linear parameters by a scale factor _a_). (as there is a normalization step, scaling doesn't affect the forward pass, nor the gradient of the BN output with regard to the initial input).
 The gradient of the BN output with regard to the scaled weights of the linear transform is 1/_a_ the initial gradient, so **larger weights produce smaller gradients ==> stabilization of parameter growth**
 
 # In practice
 
-- Batchnorm should be used with a mini-batch size > 1 (otherwise you are not normalizing anything as your batch is your sample !)
+- Batchnorm should be used with a mini-batch size > 1 (otherwise you are not normalizing anything as your batch is your sample !) (except for convolutional layers, which are normalized accross space dimensions)
 
 - Batchnorm is replaced by a linear layer at test time
 
