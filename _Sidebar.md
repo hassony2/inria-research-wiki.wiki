@@ -1,7 +1,7 @@
 [**home**](https://github.com/hassony2/inria-research-wiki/wiki)
 
 
-[action recognition papers](action-recognition-papers)
+[action recognition papers](action-papers)
 
 [adverserial papers](adverserial-papers)
 
