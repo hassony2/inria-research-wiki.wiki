@@ -1,4 +1,4 @@
-# L2 loss and blurring
+# L2 loss and blurring effect
 
 Using a L2 loss (also known as mean square loss) is attractive as it is easy to compute and differentiable.
 
