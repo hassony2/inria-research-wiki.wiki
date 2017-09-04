@@ -28,3 +28,5 @@ _Sergey Ioffe, Christian Szegedy_
 ## Loss functions
 
 [about loss functions](loss-functions)
+
+[about l2 minimization and blurring](loss-l2-blurring)
