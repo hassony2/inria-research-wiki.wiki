@@ -97,8 +97,8 @@ There are several modes of gradient descent which rely on different (N):number o
     - Pro: finds the optimal step at each iteration
     - Con: often prohibitively slow !
  
-- Mini-batch mode: 1<B<N, one epoch consists of N/B iterations (this is the common mode used for deep learning)
+- **Mini-batch mode**: 1<B<N, one epoch consists of N/B iterations (this is the common mode used for deep learning)
     - Pro: Allows for more frequent steps, and therefore often produces faster convergence
     - Con: the steps are suboptimal, as the mini-batch gradient is only an approximation of the full gradient
 
-- Stochastic mode: B=1, one epoch takes N iterations.
+- **Stochastic mode**: B=1, one epoch takes N iterations.
