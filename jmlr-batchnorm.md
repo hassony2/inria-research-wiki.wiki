@@ -91,7 +91,14 @@ The gradient of the BN output with regard to the scaled weights of the linear tr
 
 # Note on gradient descent
 
-- Three modes of gradient descent (N):number of iterations, (B):batch-size:
-- Batch mode: N=B, one epoch is same as one iteration.
-- Mini-batch mode: 1<B<N, one epoch consists of N/B iterations.
-Stochastic mode: B=1, one epoch takes N iterations.
+There are several modes of gradient descent which rely on different (N):number of iterations and (B):batch-size:
+
+- **Batch mode**: N=B, one epoch is same as one iteration (one step takes into account the gradients of all samples)
+    - Pro: finds the optimal step at each iteration
+    - Con: often prohibitively slow !
+ 
+- Mini-batch mode: 1<B<N, one epoch consists of N/B iterations (this is the common mode used for deep learning)
+    - Pro: Allows for more frequent steps, and therefore often produces faster convergence
+    - Con: the steps are suboptimal, as the mini-batch gradient is only an approximation of the full gradient
+
+- Stochastic mode: B=1, one epoch takes N iterations.
