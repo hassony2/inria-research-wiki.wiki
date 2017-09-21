@@ -16,6 +16,13 @@ _Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, Ruslan Sal
 
 _Sergey Ioffe, Christian Szegedy_
 
+### Autoencoders
+
+#### Science 2006
+
+##### **science-autoencoder** Reducing the Dimensionality of Data with Neural Networks [\[PDF\]](https://www.cs.toronto.edu/~hinton/science.pdf) [\[notes\]](science-autoencoder)
+
+_Geoffrey Hinton, Ruslan Salakhutdinov_
 
 # Notes
 
