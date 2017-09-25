@@ -9,6 +9,8 @@
 
 [deep learning papers](deep-learning-papers) 
 
+[object detection papers](detection-papers) 
+
 [domain adaptation papers](domain-adaptation-papers)
 
 [grasp papers](grasp-papers) 
