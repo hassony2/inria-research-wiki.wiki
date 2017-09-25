@@ -9,13 +9,13 @@
 
 [deep learning papers](deep-learning-papers) 
 
-[object detection papers](detection-papers) 
-
 [domain adaptation papers](domain-adaptation-papers)
 
 [grasp papers](grasp-papers) 
 
 [hand papers](hand-papers) 
+
+[object detection papers](detection-papers) 
 
 [segmentation papers](segmentation-papers)
 
