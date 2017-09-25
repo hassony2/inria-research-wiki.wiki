@@ -1,8 +1,8 @@
 # Object Detection Papers
 
-## 2015
+## ECCV
 
-### CVPR
+### ECCV
 
 ##### [\[1411.4038\]](https://arxiv.org/abs/1607.07155) A unified multi-scale deep convolutional neural network for fast object detection [\[PDF\]](https://arxiv.org/pdf/1607.07155.pdf)     [\[notes\]](1607.07155)
 
