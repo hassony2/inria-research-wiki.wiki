@@ -20,7 +20,6 @@ _Bugra Tekin, Isinsu Katircioglu, Mathieu Salzmann, Vincent Lepetit, Pascal Fua_
 
 ## ECCV
 
-
 ##### [\[arxiv 1603.06937\]](https://arxiv.org/abs/1603.06937) Stacked Hourglass Networks for Human Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1603.06937.pdf) [\[notes\]](1603.06937)
 
 _Alejandro Newell, Kaiyu Yang, Jia Deng_
