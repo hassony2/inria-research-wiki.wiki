@@ -10,6 +10,13 @@ Body Papers
 _Christoph Lassner, Javier Romero, Martin Kiefel, Federica Bogo, Michael J. Black, 
 Peter V. Gehler_
 
+
+##### [\[arxiv 1611.08050\]](https://arxiv.org/abs/1611.08050) Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields [\[PDF\]](https://arxiv.org/pdf/1611.08050.pdf)   [\[code\]](https://github.com/ZheC/Realtime_Multi-Person_Pose_Estimation) [\[notes\]](1611.08050)
+
+_Zhe Cao, Tomas Simon, Shih-En Wei, Yaser Sheikh_
+
+_read 16/10/2017_
+
 # 2016
 
 ## Arxiv
