@@ -12,7 +12,15 @@ Peter V. Gehler_
 
 # 2016
 
+## Arxiv
 
 ##### [\[arxiv 1605.05180\]](https://arxiv.org/abs/1605.05180) Structured Prediction of 3D Human Pose with Deep Neural Networks [\[PDF\]](https://arxiv.org/pdf/1605.05180.pdf) [\[notes\]](1605.05108)
 
 _Bugra Tekin, Isinsu Katircioglu, Mathieu Salzmann, Vincent Lepetit, Pascal Fua_
+
+## ECCV
+
+
+##### [\[arxiv 1603.06937\]](https://arxiv.org/abs/1603.06937) Stacked Hourglass Networks for Human Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1603.06937.pdf) [\[notes\]](1603.06937)
+
+_Alejandro Newell, Kaiyu Yang, Jia Deng_
