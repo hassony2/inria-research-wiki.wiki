@@ -110,6 +110,13 @@ _Jonathan Taylor, Benjamin Luff, Arran Topalian, Erroll Wood, Sameh Khamis, Push
 
 _read 19/05/2017_
 
+##### [\[siggraph-mano\]](https://ps.is.tuebingen.mpg.de/publications/embodiedhands) Embodied Hands : Modeling and Capturing Hands and Bodies Together [\[PDF\]](https://ps.is.tuebingen.mpg.de/uploads_file/attachment/attachment/392/Embodied_Hands_SiggraphAsia2017.pdf)   [\[project page\]](http://mano.is.tue.mpg.de/) [\[notes\]](siggraph-mano)
+
+_Javier Romero, Dimitrios Tzionas, Michael J. Black_
+
+_read 30/10/2017_
+
+
 ## 2015 papers
 
 ### BMVC
