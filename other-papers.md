@@ -7,8 +7,7 @@ Other Papers
 
 ### Arxiv (ICLR submission)
 
-##### [\[1708.05349\]](https://arxiv.org/abs/1708.05349) 
-PixelNN: Example-based Image Synthesisn [\[PDF\]](https://arxiv.org/pdf/1708.05349.pdf) [\[notes\]](1708.05349)
+##### [\[1708.05349\]](https://arxiv.org/abs/1708.05349) PixelNN: Example-based Image Synthesisn [\[PDF\]](https://arxiv.org/pdf/1708.05349.pdf) [\[notes\]](1708.05349)
 
 _Aayush Bansal, Yaser Sheikh, Deva Ramanan_
 
