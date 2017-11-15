@@ -21,4 +21,4 @@
 
 [unsupervised papers](unsupervised-papers)
 
-[other](other)
+[other](other-papers)
