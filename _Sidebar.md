@@ -20,3 +20,5 @@
 [segmentation papers](segmentation-papers)
 
 [unsupervised papers](unsupervised-papers)
+
+[other](other)
