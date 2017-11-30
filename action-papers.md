@@ -1,5 +1,11 @@
 ## 2017
 
+### CVPR
+
+##### [\[Arxiv 1705.07750\]](https://arxiv.org/abs/1705.07750) Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset [\[PdF\]](https://arxiv.org/pdf/1705.07750.pdf) [\[code\]](https://github.com/deepmind/kinetics-i3d) [\[notes\]](1705.07750)
+
+_Joao Carreira, Andrew Zisserman_
+
 ### Arxiv Papers
 
 ##### [\[Arxiv 1705.02953\]](https://arxiv.org/abs/1705.02953) Temporal Segment Networks for Action Recognition in Videos [\[project page\]](http://cvit.iiit.ac.in/research/projects/cvit-projects/first-person-action-recognition) [\[PdF\]](https://arxiv.org/pdf/1705.02953.pdf) [\[code (caffe)\]](https://github.com/yjxiong/temporal-segment-networks/) [\[notes\]](1705.02953)
