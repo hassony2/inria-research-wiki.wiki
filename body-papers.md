@@ -5,7 +5,7 @@ Body Papers
 
 ## ICCV PoseTrack challenge
 
-##### [\[arxiv 1712.09184\]](https://arxiv.org/abs/1712.09184) Detect-and-Track: Efficient Pose Estimation in Videos [\[PDF\]](https://arxiv.org/pdf/1712.09184.pdf)\[code to be published\] [\[notes\]](1712.09184)
+##### [\[arxiv 1712.09184\]](https://arxiv.org/abs/1712.09184) Detect-and-Track: Efficient Pose Estimation in Videos [\[PDF\]](https://arxiv.org/pdf/1712.09184.pdf) [\[notes\]](1712.09184)
 
 _Rohit Girdhar, Georgia Gkioxari, Lorenzo Torresani, Manohar Paluri, Du Tran_
 
