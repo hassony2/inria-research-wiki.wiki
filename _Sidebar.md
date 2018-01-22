@@ -17,6 +17,8 @@
 
 [object detection papers](detection-papers) 
 
+[optical flow papers](optical-flow-papers)
+
 [segmentation papers](segmentation-papers)
 
 [unsupervised papers](unsupervised-papers)
