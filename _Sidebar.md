@@ -1,5 +1,6 @@
 [**home**](https://github.com/hassony2/inria-research-wiki/wiki)
 
+[best practices](best-practices)
 
 [action recognition papers](action-papers)
 
