@@ -2,6 +2,9 @@ Welcome to my research wiki
 
 Here you will find various notes and links to resources (papers, codes, ...)
 
+##### [best practices](https://github.com/hassony2/inria/wiki/best-practices) on working with video datasets and doing deep-learning based experiments
+
+
 ### Papers
 
 ##### [action recognition papers](action-papers) for a list of annotated papers that focus on action recognition and localization in videos
