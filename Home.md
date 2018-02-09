@@ -4,6 +4,11 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [best practices](https://github.com/hassony2/inria/wiki/best-practices) on working with video datasets and doing deep-learning based experiments
 
+### Seminars
+
+
+##### [seminars](https://github.com/hassony2/inria/wiki/seminars) 
+
 
 ### Papers
 
