@@ -1,5 +1,18 @@
 # Working with a new dataset
 
+Keep the original dataset untouched
+Have a subfolder with all the scripts and modified outputs
+
+sequoia/data2/dataset/original datasets !
+then in yhasson/datasets
+name_of_dataset
+-- scripts
+-- soft link_to_dataset
+
+
+
+
+
 
 ## Downscale the original dataset to the maximal resolution you will use 
 
