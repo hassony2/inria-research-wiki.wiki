@@ -1,6 +1,6 @@
 # Objective
 
-Get spatio-temporal action tubes
+Get spatio-temporal action tubes for actions with less and less supervision
 
 ## Pointly-supervised action localization
 
