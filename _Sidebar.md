@@ -24,4 +24,6 @@
 
 [unsupervised papers](unsupervised-papers)
 
+[visualization papers](visualization-papers)
+
 [other](other-papers)
