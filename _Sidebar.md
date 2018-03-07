@@ -22,6 +22,8 @@
 
 [segmentation papers](segmentation-papers)
 
+[tracking papers](tracking-papers)
+
 [unsupervised papers](unsupervised-papers)
 
 [visualization papers](visualization-papers)
