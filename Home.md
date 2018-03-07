@@ -30,6 +30,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [segmentation papers](segmentation-papers) for a list of annotated papers that focus on semantic segmentation
 
+##### [tracking papers](tracking-papers) for a list of annotated papers that focus on object tracking in videos
+
 ##### [visualization papers](visualization-papers) for a list of annotated papers that focus on visually understanding neural networks' predictions (for instance class attribution studies)
 
 ##### [other papers](other-papers) for a list of papers that have subjects that do not fall among the aforementioned categories
