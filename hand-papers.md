@@ -151,7 +151,15 @@ _read 17/05/2017_
 
 _Minjie Cai, Kris M Kitani, Yoichi Sato_
 
-_read 19/05/207_
+_read 19/05/2017_
+
+### ICCV
+
+##### [\[1704.00529\]](https://arxiv.org/abs/1704.00529) 3D object reconstruction from hand-object interactions [\[PDF\]](https://arxiv.org/pdf/1704.00529.pdf)  [\[notes\]](1704.00529) 
+
+_Dimitrios Tzionas, Juergen Gall_
+
+_read 11/04/2018_
 
 # Theses
 
