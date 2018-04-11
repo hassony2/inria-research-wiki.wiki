@@ -1,6 +1,15 @@
 Body Papers
 ===========
 
+# 2018
+
+## CVPR
+
+##### [\[arxiv 1712.09184\]](https://arxiv.org/abs/1801.01615) Total Capture: A 3D Deformation Model for Tracking Faces, Hands, and Bodies [\[PDF\]](https://arxiv.org/pdf/1801.01615.pdf) [\[notes\]](1801.01615)
+
+_Hanbyul Joo, Tomas Simon, Yaser Sheikh_
+
+
 # 2017
 
 ## ICCV PoseTrack challenge
