@@ -20,7 +20,7 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [deep learning papers](deep-learning-papers) for a list of annotated papers that focus on broad aspects of deep learning (SGD, techniques such as dropout, batchnorm...)
 
-##### [domain adaptation papers](domain-adaptation-papers) with a focus on synthetic to real images domain adaptation
+##### [synthetic/domain adaptation papers](domain-adaptation-papers) with a focus on synthetic to real images domain adaptation
 
 ##### [grasp papers](grasp-papers) for papers that focus on grasps (usually robotics approach)
 
