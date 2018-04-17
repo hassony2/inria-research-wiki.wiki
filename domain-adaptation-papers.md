@@ -20,6 +20,16 @@ _Konstantinos Bousmalis, Nathan Silberman, David Dohan, Dumitru Erhan, Dilip Kri
 
 _read 03/08/2017_
 
+## 2016 Papers
+
+### GMDL (Workshop at ECCV)
+
+#####  [\[arxiv 1603.08152\]](https://arxiv.org/abs/1603.08152) How useful is photo-realistic rendering for visual learning? [\[PDF\]](https://arxiv.org/pdf/1603.08152.pdf)  [\[notes\]](1603.08152) 
+
+_Yair Movshovitz-Attias, Takeo Kanade, Yaser Sheikh_
+
+_read 17/04/2018_
+
 ## 2015 Papers
 
 ### ICML
