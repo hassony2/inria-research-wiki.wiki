@@ -2,6 +2,16 @@
 
 ## 2017 Papers
 
+### IJCV
+
+####  [\[arxiv 1801.06397\]](https://arxiv.org/abs/1801.06397) What Makes Good Synthetic Training Data for Learning Disparity and Optical Flow Estimation? [\[PDF\]](https://arxiv.org/pdf/1801.06397.pdf)  [\[notes\]](1801.06397) 
+
+_Nikolaus Mayer, Eddy Ilg, Philipp Fischer, Caner Hazirbas, Daniel Cremers, Alexey Dosovitskiy, Thomas Brox_
+
+_read 17/04/2018_
+
+## 2017 Papers
+
 ### ICCV
 
 #####  [\[arxiv 1612.05424\]](https://arxiv.org/abs/1612.05424) Unsupervised Pixel-Level Domain Adaptation with Generative Adversarial Networks [\[PDF\]](https://arxiv.org/pdf/1612.05424.pdf)  [\[notes\]](1612.05424) 
