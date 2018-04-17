@@ -10,7 +10,7 @@
 
 [deep learning papers](deep-learning-papers) 
 
-[domain adaptation papers](domain-adaptation-papers)
+[synthetic/domain adaptation papers](domain-adaptation-papers)
 
 [grasp papers](grasp-papers) 
 
