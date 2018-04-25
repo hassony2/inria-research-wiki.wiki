@@ -28,6 +28,14 @@ _Jian Zhao, Lin Xiong, Karlekar Jayashree, Jianshu Li, Fang Zhao, Zhecan Wang_
 
 _read 04/25/2017_
 
+### Arxiv
+
+#####  [\[arxiv 1710.10710\]](https://arxiv.org/abs/1710.10710) On Pre-Trained Image Features and Synthetic Images for Deep Learning [\[PDF\]](https://arxiv.org/pdf/1710.10710.pdf)  [\[notes\]](1710.10710) 
+
+_Stefan Hinterstoisser, Vincent Lepetit, Paul Wohlhart, Kurt Konolige_
+
+_read 04/25/2017_
+
 ## 2016 Papers
 
 ### GMDL (Workshop at ECCV)
