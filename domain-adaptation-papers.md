@@ -20,6 +20,14 @@ _Konstantinos Bousmalis, Nathan Silberman, David Dohan, Dumitru Erhan, Dilip Kri
 
 _read 03/08/2017_
 
+### NIPS
+
+#####  [\[nips 17.6612\]](https://papers.nips.cc/paper/6612-dual-agent-gans-for-photorealistic-and-identity-preserving-profile-face-synthesis.pdf) Unsupervised Pixel-Level Domain Adaptation with Generative Adversarial Networks [\[PDF\]](https://papers.nips.cc/paper/6612-dual-agent-gans-for-photorealistic-and-identity-preserving-profile-face-synthesis.pdf)  [\[notes\]](nips.17.6612) 
+
+_Jian Zhao, Lin Xiong, Karlekar Jayashree, Jianshu Li, Fang Zhao, Zhecan Wang_
+
+_read 04/25/2017_
+
 ## 2016 Papers
 
 ### GMDL (Workshop at ECCV)
