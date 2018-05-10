@@ -1,5 +1,6 @@
 ## Table of Contents
  - [Papers](#papers)
+    - [2018](#2017-papers)
     - [2017](#2017-papers)
     - [2016](#2016-papers)
     - [2015](#2015-papers)
@@ -7,6 +8,17 @@
     - [2016](#2016-theses)
 
 # Papers
+
+## 2018 papers 
+
+### CVPR
+
+####   [\[arxiv 1803.11404\]](https://arxiv.org/abs/1705.01389) Cross-modal Deep Variational Hand Pose Estimation  [\[PDF\]](https://arxiv.org/pdf/1803.11404.pdf)    [\[notes\]](1803.11404) 
+
+_Adrian Spurr, Jie Song, Seonwook Park, Otmar Hilliges_
+
+_read 10/05/2018_
+
 
 ## 2017 papers
 
