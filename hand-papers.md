@@ -13,7 +13,15 @@
 
 ### CVPR
 
-####   [\[arxiv 1803.11404\]](https://arxiv.org/abs/1705.01389) Cross-modal Deep Variational Hand Pose Estimation  [\[PDF\]](https://arxiv.org/pdf/1803.11404.pdf)    [\[notes\]](1803.11404) 
+####   [\[arxiv 1711.08996\]](https://arxiv.org/abs/1711.08996) Dense 3D Regression for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1711.08996.pdf)    [\[notes\]](1711.08996) 
+
+_Chengde Wan, Thomas Probst, Luc Van Gool, Angela Yao_
+
+_read 01/07/2018_
+
+
+
+####   [\[arxiv 1803.11404\]](https://arxiv.org/abs/1803.11404) Cross-modal Deep Variational Hand Pose Estimation  [\[PDF\]](https://arxiv.org/pdf/1803.11404.pdf)    [\[notes\]](1803.11404) 
 
 _Adrian Spurr, Jie Song, Seonwook Park, Otmar Hilliges_
 
