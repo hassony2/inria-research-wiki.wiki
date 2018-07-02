@@ -13,7 +13,14 @@
 
 ### CVPR
 
-####   [\[arxiv 1711.08996\]](https://arxiv.org/abs/1711.08996) Dense 3D Regression for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1711.08996.pdf)    [\[notes\]](1711.08996) 
+####   [\[arxiv 1711.07399\]](https://arxiv.org/abs/1711.08996) V2V-PoseNet: Voxel-to-Voxel Prediction Network for Accurate 3D Hand and Human Pose Estimation from a Single Depth Map [\[PDF\]](https://arxiv.org/pdf/1711.07399.pdf)    [\[code\]](https://github.com/mks0601/V2V-PoseNet_RELEASE) [\[notes\]](1711.07399) 
+
+_Gyeongsik Moon, Kyoung Mu Lee_
+
+_read 02/07/2018_
+
+
+####   [\[arxiv 1711.08996\]](https://arxiv.org/abs/1711.08996) Dense 3D Regression for Hand Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1711.08996.pdf)  [\[code\]](https://github.com/melonwan/denseReg)  [\[notes\]](1711.08996) 
 
 _Chengde Wan, Thomas Probst, Luc Van Gool, Angela Yao_
 
