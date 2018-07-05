@@ -32,6 +32,7 @@ What connects correlaton and causation ?
 When are A and B correlated ? When A causes B, B causes A or C causes A and B.
 Depending on each case, if I manipulate B, the impact of this manipulation on A will be different.
 
+The rigorous scientific process is to formulate an experiment and then test the hypotheses by trying to invalidate it.
 The cure for confounding correlations is randomization !
 The only way to know if A causes B is to control A ourselve, and specifically, by randomizing A.
 
