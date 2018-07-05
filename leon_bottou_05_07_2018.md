@@ -37,6 +37,12 @@ The only way to know if A causes B is to control A ourselve, and specifically, b
 
 ## Causal inference
 
-
 We assume we know what causes what.
 See [paper on causal inference by Bottou](http://leon.bottou.org/papers/bottou-jmlr-2013)
+
+## Causal intuition
+
+Simpson confounding (correlation != causation)
+A model with positive correlation between x and y can have negative correlation if z has specific correlations with x and y.
+The only way to discover the 'real' causation relationship between x and y,  you need to manipulate x by keeping everything else equal. You can only observe the real effect of x on y by manipulation.
+
