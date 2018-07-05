@@ -47,3 +47,8 @@ Simpson confounding (correlation != causation)
 A model with positive correlation between x and y can have negative correlation if z has specific correlations with x and y.
 The only way to discover the 'real' causation relationship between x and y,  you need to manipulate x by keeping everything else equal. You can only observe the real effect of x on y by manipulation.
 
+Observations can give an intuition of causation but no proofs !
+
+How to understand image data ? Ask questions: 'what happens if we remove the cars, the bridge (what happens to the cars ?!) ?
+
+Affordances
