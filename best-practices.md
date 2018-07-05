@@ -26,6 +26,7 @@ By default ls sorts files and waits until sorted before displaying
 
 --> use `ls -f` to remove sorting
 
+`ls path/to/folder | less` to have non-blocking ls on folder with many small files. 
 # Experimenting
 
 Be lean in your experiments : do not scale up before knowing if you will actually need to scale up.
