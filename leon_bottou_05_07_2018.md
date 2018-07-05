@@ -35,3 +35,8 @@ Depending on each case, if I manipulate B, the impact of this manipulation on A 
 The cure for confounding correlations is randomization !
 The only way to know if A causes B is to control A ourselve, and specifically, by randomizing A.
 
+## Causal inference
+
+
+We assume we know what causes what.
+See [paper on causal inference by Bottou](http://leon.bottou.org/papers/bottou-jmlr-2013)
