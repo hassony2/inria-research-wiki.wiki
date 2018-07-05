@@ -10,4 +10,6 @@ Action recognition systems learn to be statistically correct but can miss the co
 Humans rely on the understanding of the underlying structure of data and not statistical correlations.
 
 
+'Some of my best friends are linguists' Frederick Jilenick's task --> it is our task to find a way to make use of the knowledge of linguists, and we are failing at this right now.
+
 
