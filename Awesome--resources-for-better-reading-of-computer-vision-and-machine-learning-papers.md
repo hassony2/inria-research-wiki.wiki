@@ -10,9 +10,8 @@
 
 </details>
 
-## Motivation
 
-<details> <summary> I wish I read about this earlier ! </summary>
+<details> <summary> Fast and efficient paper reading is critical for your PhD success</summary>
 
 - Best reading practices and resources for research can be found out organically as you start, through (sometimes painful) trial and error cycles, but there must be a better way !
 - A PhD can be a race against time (you have to stay up-to-date with recent publications, you have to match state of the art results which is getting more and more competitive as time goes, and you have to finish writing your thesis before your funding runs out!). Therefore your reading has to be as efficient as can be.
