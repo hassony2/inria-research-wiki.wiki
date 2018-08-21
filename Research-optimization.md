@@ -1,4 +1,6 @@
-# Disclaimers
+# Useful tools for your Computer Vision PhD
+
+## Disclaimers
 
 <details>
 
@@ -13,7 +15,7 @@
 
 </details>
 
-# Motivation
+## Motivation
 
 <details> <summary> Why I think this could be useful for someone </summary>
 
@@ -25,7 +27,7 @@
 
 </details>
 
-# Keeping up with (very quickly evolving fields)
+## Keeping up with (very quickly evolving fields)
 
 Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
 
@@ -38,6 +40,6 @@ Thankfully there are some tools that can help you with that !
 - [awesome lists on github]()
 
 
-# If you ended up here you might be interested in...
+## If you ended up here you might be interested in...
 
 [Bill Freeman's 2014 slides on writing a good CVPR submission](https://billf.mit.edu/sites/default/files/documents)/cvprPapers.pdf)
