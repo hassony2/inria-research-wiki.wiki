@@ -7,7 +7,7 @@
 
 <details>
 
-<summary> Is your reading similar to mine ? Could this be useful to you ? </summary>
+<summary> Do we have similar reading interests ? Could this be useful to you ? </summary>
 
 - I am a PhD student in Computer Vision, in the deep-learning era, my reading can be roughly separated in two categories:
     - deep learning papers with usually a marginal theoretical input but important experimental findings which provide building-blocks that might be useful to me
