@@ -34,15 +34,15 @@ Thankfully there are some tools that can help you with that !
 
 - [arxiv sanity](http://www.arxiv-sanity.com/)
 
-<details> <summary> A nice wrapper over [arxiv](https://arxiv.org/) to search for recent machine learning and vision papers </summary> 
+<details> <summary> A nice wrapper over <a url="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
 
-Pros: 
+#### Pros: 
 
 - easy query of papers with the research tool using keywords, author names, ...
 - allows you to save papers in a virtual library for future reading
 - good [top recent](http://www.arxiv-sanity.com/top?timefilter=month&vfilter=all) functionality based on what people put into their library (which I found a more reliable metric then [hype](http://www.arxiv-sanity.com/toptwtr?timefilter=month) which is based on tweets
 
-Cons:
+#### Cons:
 - only covers the last three years, so only useful to find recent papers
 
 </details>
