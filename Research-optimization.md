@@ -2,7 +2,7 @@
 
 <details>
 
-<summary> Is your research similar to mine ? Could this be useful to you ? <summary>
+<summary> Is your research similar to mine ? Could this be useful to you ? </summary>
 
 <p>
 <ul>
