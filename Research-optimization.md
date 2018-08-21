@@ -32,9 +32,8 @@ Computer vision has attracted significant interest since deep-learning has made 
 
 Thankfully there are some tools that can help you with that !
 
-- [arxiv sanity](http://www.arxiv-sanity.com/)
 
-<details> <summary> A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
+<details> <summary> <a href="http://www.arxiv-sanity.com"><b>arxiv sanity</b> </a> A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
 
 #### Pros: 
 
@@ -47,7 +46,7 @@ Thankfully there are some tools that can help you with that !
 
 </details>
 
-- [arxiv vanity]()
+- [arxiv vanity](https://www.arxiv-vanity.com/)
 
 - [awesome lists on github]()
 
