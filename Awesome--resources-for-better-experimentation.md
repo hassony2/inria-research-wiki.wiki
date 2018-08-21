@@ -1,5 +1,8 @@
 # Useful tools for your Computer Vision PhD
 
+- Other people have gone through the trial-and-error process before you, and maybe instead of repeating the process you can learn from them
+- After going through several "How did I not find out about this earlier?!" moments, I think it would be great to gather in writing some tools and best-practices that I wish I had found out about earlier !
+
 ## Disclaimers
 
 <details>
