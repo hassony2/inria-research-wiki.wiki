@@ -33,7 +33,7 @@ Computer vision has attracted significant interest since deep-learning has made 
 Thankfully there are some tools that can help you with that !
 
 
-<details> <summary> <a href="http://www.arxiv-sanity.com"><b>arxiv sanity</b> </a> A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
+<details> <summary> <a href="http://www.arxiv-sanity.com"><b>arxiv sanity</b></a>: A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
 
 #### Pros: 
 
@@ -46,8 +46,15 @@ Thankfully there are some tools that can help you with that !
 
 </details>
 
-- [arxiv vanity](https://www.arxiv-vanity.com/)
+<details> <summary> <a href="https://www.arxiv-vanity.com/"> <b> arxiv vanity</b>: A tool to read arxiv papers in your browser, useful if you read papers on your smartphone ! </summary>
 
+#### Pros:
+- Simple interface which converts arxiv papers to webpages for easy scrolling
+
+#### Cons:
+- No easy tools to annotate the paper on your smartphone
+
+</details>
 - [awesome lists on github]()
 
 
