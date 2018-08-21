@@ -61,7 +61,7 @@ Thankfully there are some tools that can help you with that !
 #### Pros:
 - Exist on a large variety of topics, and at different granularitiees, don't know where to start ? Try a [search on github](https://github.com/search?q=awesome+lists) with `awesome list` and some additional keywords
 - For instance, for me the most interesting ones are [awesome-hand-pose-estimation](https://github.com/xinghaochen/awesome-hand-pose-estimation) [awesomep-deep-vision](https://github.com/kjw0612/awesome-deep-vision)
-- Can allow to keep-up with papers of a very specific subfield (as in the [hand-pose-estimation case]((https://github.com/xinghaochen/awesome-hand-pose-estimation))
+- Can allow you to painlessly keep-up with papers of a very specific subfield (as in the [hand-pose-estimation case](https://github.com/xinghaochen/awesome-hand-pose-estimation))
  
 #### Cons:
 
