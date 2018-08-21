@@ -1,5 +1,11 @@
 # Useful tools for your Computer Vision PhD
 
+- I am a PhD student in Computer Vision, in the deep-learning era, my reading can be roughly separated in two categories:
+    - deep learning papers with usually a marginal theoretical input but important experimental findings which provide building-blocks that might be useful to me
+    - domain-specific papers that depict methods to produce state-of-the-art results on some task
+
+- While reading I often need both understand the general idea behind a paper as well as low-level implementation details, but I rarely need to understand complex math equations
+
 Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
 
 Thankfully there are some tools that can help you with that !
