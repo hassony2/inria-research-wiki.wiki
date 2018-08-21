@@ -15,11 +15,15 @@
 
 # Motivation
 
+<details> <summary> Why I think this could be useful for someone </summary>
+
 - Best practices for research can be found out organically as you start, through (sometimes painful) trial and error cycles, which is time consuming.
 - A PhD is a bit of a race against time (you have to be fast so that you are working on up-to-date topics, and match state of the art results, which are getting more and more competitive as time goes, and so that you can write your thesis before your funding runs out!)
 - Other people have gone through the trial-and-error process before you, and maybe instead of repeating the process you can learn from them
 
 - After going through several "How did I not find out about this earlier?!" moments, I think it would be great to gather in writing some tools and best-practices that I wish I had found out about earlier !
+
+</details>
 
 # Keeping up with (very quickly evolving fields)
 
