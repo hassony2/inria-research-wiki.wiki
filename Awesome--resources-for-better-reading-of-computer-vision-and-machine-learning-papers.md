@@ -78,10 +78,6 @@ Thankfully there are some tools that can help you with that !
 - If you want to understand some hype or widely used paper, chances you will find it there, and if you find it it will help you understand the general ideas as well as the implementation details
 
 #### Cons:
-- Of course, not *all* papers are available in this cheat-sheet format
+- Of course, as this effort mainly relies on the effort of one (very productive) person, not *all* papers are available in this cheat-sheet format
 
 </details>
-
-## If you ended up here you might be interested in...
-
-[Bill Freeman's 2014 slides on writing a good CVPR submission](https://billf.mit.edu/sites/default/files/documents)/cvprPapers.pdf)
