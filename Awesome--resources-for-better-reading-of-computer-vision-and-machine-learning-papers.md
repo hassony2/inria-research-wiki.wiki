@@ -1,4 +1,6 @@
-# Useful tools for your Computer Vision PhD
+## Useful tools for your Computer Vision PhD
+
+### Awesome  resources for better reading of computer vision and machine learning papers
 
 Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
 
