@@ -10,4 +10,5 @@ Read author *and* reviewer guidelines to know how not to get rejectet *and* how 
 
 ## Writing advice from those who know best !
 
-[Bill Freeman's 2014 slides on writing a good CVPR submission](https://billf.mit.edu/sites/default/files/documents)/cvprPapers.pdf)
+
+[Bill Freeman's 2014 slides on writing a good CVPR submission](https://www.cc.gatech.edu/~parikh/citizenofcvpr/static/slides/freeman_how_to_write_papers.pdf) (and previous [2014 version](https://billf.mit.edu/sites/default/files/documents)/cvprPapers.pdf))
