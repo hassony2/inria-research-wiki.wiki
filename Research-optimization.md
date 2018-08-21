@@ -34,7 +34,7 @@ Thankfully there are some tools that can help you with that !
 
 - [arxiv sanity](http://www.arxiv-sanity.com/)
 
-<details> <summary> A nice wrapper over <a url="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
+<details> <summary> A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
 
 #### Pros: 
 
