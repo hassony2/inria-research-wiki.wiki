@@ -2,24 +2,17 @@
 
 ## Awesome  resources for better reading of computer vision and machine learning paper
 
-
-## Disclaimers
+## Is this for you ?
 
 <details>
 
 <summary> Are you starting a PhD in deep-learning-based computer vision ? </summary>
 
-- I am a PhD student in Computer Vision, in the deep-learning era, my reading can be roughly separated in two categories:
-    - deep learning papers with usually a marginal theoretical input but important experimental findings which provide building-blocks that might be useful to me
-    - domain-specific papers that depict methods to produce state-of-the-art results on some task
-
-- While reading I often need both understand the general idea behind a paper as well as low-level implementation details, but I rarely need to understand complex math equations
-
 </details>
 
 ## Motivation
 
-<details> <summary> Why I think this could be useful for someone </summary>
+<details> <summary> I wish I read about this earlier ! </summary>
 
 - Best reading practices and resources for research can be found out organically as you start, through (sometimes painful) trial and error cycles, but there must be a better way !
 - A PhD can be a race against time (you have to stay up-to-date with recent publications, you have to match state of the art results which is getting more and more competitive as time goes, and you have to finish writing your thesis before your funding runs out!). Therefore your reading has to be as efficient as can be.
