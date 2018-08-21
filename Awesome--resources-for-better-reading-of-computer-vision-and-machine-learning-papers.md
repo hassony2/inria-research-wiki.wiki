@@ -28,17 +28,6 @@
 
 <br/>
 
-<details><summary><a href="https://www.arxiv-vanity.com/"><b>arxiv vanity</b></a>: A tool to read arxiv papers in your browser, useful to read papers on your smartphone ! </summary>
-
-#### Pros:
-- Simple interface which converts arxiv papers to webpages for easy scrolling
-
-#### Cons:
-- No easy tools to annotate the paper on your smartphone
-
-</details>
-
-<br/>
 
 <details><summary><a href="https://github.com/jnv/lists"><b>awesome paper lists on github </b> </a>: Lists of "awesome" papers and resources specific to a subject</summary>
 
@@ -65,6 +54,19 @@
 
 #### Cons:
 - Of course, as this effort mainly relies on the effort of one (very productive) person, not *all* papers are available in this cheat-sheet format
+
+</details>
+
+<br/>
+
+
+<details><summary><a href="https://www.arxiv-vanity.com/"><b>arxiv vanity</b></a>: A tool to read arxiv papers in your browser, useful to read papers on your smartphone ! </summary>
+
+#### Pros:
+- Simple interface which converts arxiv papers to webpages for easy scrolling
+
+#### Cons:
+- No easy tools to annotate the paper on your smartphone
 
 </details>
 
