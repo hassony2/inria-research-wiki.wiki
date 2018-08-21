@@ -43,6 +43,7 @@
 
 </details>
 
+
 <details><summary><a href="https://github.com/jnv/lists"><b>awesome paper lists on github </b> </a>: Lists of "awesome" papers and resources specific to a subject</summary>
 
 #### Pros:
@@ -55,6 +56,7 @@
 - Relies purely on community efforts 
 - Might not exist for your specific sub-domain of interest (for instance, I surprisingly wasn't able to find a body-pose awesome list), this is the opportunity to create one ! It will surely benefit the community
 </details>
+
 
 <details>
 <summary><a href="https://github.com/aleju/papers"><b>Aleju's papers</b></a>: Alexander Jung's paper summaries of a large number of popular deep learning papers, understand many popular deep learning papers in a fraction of the full paper's reading time </summary>
