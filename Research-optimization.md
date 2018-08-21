@@ -1,6 +1,7 @@
 # Disclaimers
 
 <details>
+
 <summary> Is your research similar to mine ? Could this be useful to you ? <summary>
 
 <ul>
