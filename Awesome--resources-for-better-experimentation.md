@@ -1,4 +1,5 @@
 # Useful tools for your Computer Vision PhD
+- Best reading practices and resources for research can be found out organically as you start, through (sometimes painful) trial and error cycles, but there must be a better way !
 
 - I am a PhD student in Computer Vision, in the deep-learning era, my reading can be roughly separated in two categories:
     - deep learning papers with usually a marginal theoretical input but important experimental findings which provide building-blocks that might be useful to me
