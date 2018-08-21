@@ -61,7 +61,12 @@ Thankfully there are some tools that can help you with that !
 #### Pros:
 - Exist on a large variety of topics, and at different granularitiees
 - For instance, for me the most interesting ones are [awesome-hand-pose-estimation](https://github.com/xinghaochen/awesome-hand-pose-estimation) [awesomep-deep-vision](https://github.com/kjw0612/awesome-deep-vision)
+- Can allow to keep-up with papers of a very specific subfield (as in the [hand-pose-estimation case]((https://github.com/xinghaochen/awesome-hand-pose-estimation))
+ 
+#### Cons:
 
+- Relies purely on community efforts
+- Might not exist for your specific sub-domain of interest, this is the opportunity to create one ! It will surely benefit the community
 </details>
 
 <details>
