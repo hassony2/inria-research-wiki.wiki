@@ -1,13 +1,12 @@
 # Useful tools for your Computer Vision PhD
 
-## Disclaimers
+This page is an effort to gather the advice I can find on how to write a good paper, with as focus on top-tier computer vision conferences (CVPR, ECCV, ICCV) 
 
-<details>
-<summary> Who could benefit from this ? </summary>
-
-- I have yet to write my first submission (slowly getting there !) and this page is an effort to gather the advice I can find on how to write a good paper, in order to make the best first submission possible to top-tier computer vision conferences (CVPR, ECCV, ICCV) as well as second-tier conferences.
-- This lists therefore assumes no previous paper-writing experience, although it will surely contain some resources that could be useful to some more experienced scientific writers
 </details>
+
+## Follow guidelines
+
+Read author *and* reviewer guidelines to know how not to get rejectet *and* how to get accepted
 
 ## Writing advice from those who know best !
 
