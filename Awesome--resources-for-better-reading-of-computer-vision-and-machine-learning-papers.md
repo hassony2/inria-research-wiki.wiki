@@ -2,14 +2,7 @@
 
 ## Awesome  resources for better reading of computer vision and machine learning paper
 
-## Is this for you ?
-
-<details>
-
-<summary> Are you starting a PhD in deep-learning-based computer vision ? </summary>
-
-</details>
-
+#### Are you starting a PhD in deep-learning-based computer vision ?
 
 <details> <summary> Fast and efficient paper reading is critical for your PhD success</summary>
 
