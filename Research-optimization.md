@@ -26,7 +26,7 @@
 
 </details>
 
-## Keeping up with (very quickly evolving fields)
+## Reading resources : Keeping up with our quickly evolving field
 
 Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
 
@@ -64,6 +64,17 @@ Thankfully there are some tools that can help you with that !
 
 </details>
 
+<details><a href="https://github.com/aleju/papers">Aleju's papers</a>: Alexander Jung's paper summaries of a large number of popular deep learning papers, understand many popular deep learning papers in a fraction of the full paper's reading time </summary></summary>
+
+#### Pros:
+
+- Covers a **lot** of papers, probably any fundation paper of deep learning ([batch-norm](https://github.com/aleju/papers/blob/00738fd38435e224aa10c04421e6abea199b92a6/neural-nets/Batch_Normalization.md), [adam](https://github.com/aleju/papers/blob/00738fd38435e224aa10c04421e6abea199b92a6/neural-nets/Adam.md), ...), a lot of widely-used papers ([Mask-RCNN](https://github.com/aleju/papers/blob/3d0fe44ad55e143390bd298dfd1d5c6050a5bcca/neural-nets/Mask_R-CNN.md), [Cycle-GAN](https://github.com/aleju/papers/blob/6873ee03a24b2ab08fae20eeeb323ae06511b969/neural-nets/Unsupervised_Image-to-Image_Translation_Networks.md), ...)
+- If you want to understand some hype or widely used paper, chances you will find it there, and if you find it it will help you understand the general ideas as well as the implementation details
+
+#### Cons:
+- Of course, not *all* papers are available in this cheat-sheet format
+
+</details>
 
 ## If you ended up here you might be interested in...
 
