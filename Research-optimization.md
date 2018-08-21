@@ -46,7 +46,7 @@ Thankfully there are some tools that can help you with that !
 
 </details>
 
-<details> <summary> <a href="https://www.arxiv-vanity.com/"> <b> arxiv vanity</b></a>: A tool to read arxiv papers in your browser, useful if you read papers on your smartphone ! </summary>
+<details><summary><a href="https://www.arxiv-vanity.com/"><b>arxiv vanity</b></a>: A tool to read arxiv papers in your browser, useful if you read papers on your smartphone ! </summary>
 
 #### Pros:
 - Simple interface which converts arxiv papers to webpages for easy scrolling
@@ -56,7 +56,7 @@ Thankfully there are some tools that can help you with that !
 
 </details>
 
-<details> <summary> <a href="https://github.com/jnv/lists"> <b> awesome paper lists on github </b> </a>: Lists of "awesome" papers and resources specific to a subject</summary>
+<details><summary><a href="https://github.com/jnv/lists"><b>awesome paper lists on github </b> </a>: Lists of "awesome" papers and resources specific to a subject</summary>
 
 #### Pros:
 - Exist on a large variety of topics, and at different granularitiees
