@@ -1,5 +1,10 @@
 # Useful tools for your Computer Vision PhD
 
+Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
+
+Thankfully there are some tools that can help you with that !
+
+
 ## Disclaimers
 
 <details>
@@ -27,11 +32,6 @@
 </details>
 
 ## Reading resources : Keeping up with our quickly evolving field
-
-Computer vision has attracted significant interest since deep-learning has made its latest breakthrough in 2012, this means the field gets more and more crowded, and keeping up with latest papers can become a challenge.
-
-Thankfully there are some tools that can help you with that !
-
 
 <details> <summary> <a href="http://www.arxiv-sanity.com"><b>arxiv sanity</b></a>: A nice wrapper over <a href="https://arxiv.org/">arxiv</a> to search for recent machine learning and vision papers </summary> 
 
