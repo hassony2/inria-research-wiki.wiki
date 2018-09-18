@@ -10,6 +10,12 @@ Body Papers
 _Hanbyul Joo, Tomas Simon, Yaser Sheikh_
 
 
+##### [\[arxiv 1712.06584\]](https://arxiv.org/abs/1712.06584)  End-to-end Recovery of Human Shape and Pose [\[PDF\]](https://arxiv.org/pdf/1712.06584.pdf) [\[notes\]](1712.06584)
+
+_Angjoo Kanazawa, Michael J Black, David W Jacobs, Jitendra Malik_
+
+_read 2018/09/18_
+
 # 2017
 
 ## ICCV PoseTrack challenge
