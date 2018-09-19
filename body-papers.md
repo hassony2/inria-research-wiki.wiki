@@ -3,6 +3,14 @@ Body Papers
 
 # 2018
 
+## ECCV
+
+##### [\[arxiv 1804.06208\]](https://arxiv.org/abs/1801.01615) Simple Baselines for Human Pose Estimation and Tracking [\[PDF\]](https://arxiv.org/pdf/1804.06208.pdf) [\[notes\]](1804.06208) [\[code\]](https://github.com/Microsoft/human-pose-estimation.pytorch)
+
+_Bin Xiao, Haiping Wu, Yichen Wei_
+
+_read 2018/09/19_
+
 ## CVPR
 
 ##### [\[arxiv 1712.09184\]](https://arxiv.org/abs/1801.01615) Total Capture: A 3D Deformation Model for Tracking Faces, Hands, and Bodies [\[PDF\]](https://arxiv.org/pdf/1801.01615.pdf) [\[notes\]](1801.01615)
