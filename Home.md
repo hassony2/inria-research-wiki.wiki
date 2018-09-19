@@ -26,7 +26,9 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [hand papers](hand-papers) for a list of annotated papers that focus on hands (hand pose estimation, hand tracking, grasp recognition, ...)  
 
-##### [detection papers](detection-papers) papers focusing on object annotation (with a special focus on hands)  
+##### [detection papers](detection-papers) focusing on object annotation (with a special focus on hands)  
+
+##### [object reconstruction](object-reconstruction-papers) papers that target object (point cloud, meshes) reconstruction from various inputs (point clouds, images, ...)
 
 ##### [segmentation papers](segmentation-papers) for a list of annotated papers that focus on semantic segmentation
 
