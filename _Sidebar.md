@@ -18,6 +18,8 @@
 
 [object detection papers](detection-papers) 
 
+[object reconstruction](object-reconstruction-papers)
+
 [optical flow papers](optical-flow-papers)
 
 [segmentation papers](segmentation-papers)
