@@ -10,3 +10,22 @@ Selection:
 
 # Interactive demos
 - [biggan image generation](https://colab.research.google.com/github/tensorflow/hub/blob/master/examples/colab/biggan_generation_with_tf_hub.ipynb#scrollTo=HuCO9tv3IKT2)
+
+# Convolutional Neural Network
+
+## Detecting and combining patters
+
+[interactive digits](http://scs.ryerson.ca/~aharley/vis/conv/)
+
+
+# Transforming existing images
+
+## Enhancing patterns
+
+[video clip](https://www.youtube.com/watch?v=oyxSerkkP4o)
+
+## Cycle gan
+
+[Landscapte to water-color/stainglass](https://forums.fast.ai/t/cycle-gan-art-completing-visual-loop/15279)
+
+## Generating new images
