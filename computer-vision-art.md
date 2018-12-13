@@ -24,6 +24,10 @@ Selection:
 
 [video clip](https://www.youtube.com/watch?v=oyxSerkkP4o)
 
+All the way into the mainstream
+
+[hallucinating patterns by maroon 5](https://youtu.be/XatXy6ZhKZw?t=196)
+
 ## Cycle gan
 
 [Landscapte to water-color/stainglass](https://forums.fast.ai/t/cycle-gan-art-completing-visual-loop/15279)
