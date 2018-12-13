@@ -30,6 +30,10 @@ All the way into the mainstream
 
 ## Cycle gan
 
+[Examples in original github](https://github.com/junyanz/CycleGAN)
+
 [Landscapte to water-color/stainglass](https://forums.fast.ai/t/cycle-gan-art-completing-visual-loop/15279)
+
+[More examples](https://www.boredpanda.com/neural-networks-6/?utm_source=google&utm_medium=organic&utm_campaign=organic)
 
 ## Generating new images
