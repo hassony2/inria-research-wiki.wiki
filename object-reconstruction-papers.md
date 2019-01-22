@@ -1,3 +1,13 @@
+# 2019
+
+## Arxiv
+
+#####  [\[arxiv 1901.05103\]](https://arxiv.org/abs/1901.05103) DeepSDF: Learning Continuous Signed Distance Functions for Shape Representation [\[PDF\]](https://arxiv.org/pdf/1901.05103.pdf) [\[notes\]](1901.05103)
+
+_Jeong Joon Park, Julian Straub, Richard Newcombe_
+
+_read 2019/01/22_
+
 # 2018
 
 ## ECCV
