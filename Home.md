@@ -30,6 +30,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 
 ##### [object reconstruction](object-reconstruction-papers) papers that target object (point cloud, meshes) reconstruction from various inputs (point clouds, images, ...)
 
+#####  [object registration](object-registration-pages) for papers that tackle alignments between point clouds, models and depth maps
+
 ##### [segmentation papers](segmentation-papers) for a list of annotated papers that focus on semantic segmentation
 
 ##### [tracking papers](tracking-papers) for a list of annotated papers that focus on object tracking in videos
