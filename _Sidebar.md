@@ -20,6 +20,8 @@
 
 [object reconstruction](object-reconstruction-papers)
 
+[object registration](object-registration-pages)
+
 [optical flow papers](optical-flow-papers)
 
 [segmentation papers](segmentation-papers)
