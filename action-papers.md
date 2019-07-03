@@ -13,7 +13,7 @@ _read 2019/07/03_
 
 ### NeurIPS
 
-##### [\[Arxiv 1805.11592\]](https://arxiv.org/abs/1805.11592) Playing hard exploration games by watching [PdF](https://arxiv.org/pdf/1805.11592.pdf) [\[notes\]](1805.11592)
+##### [\[Arxiv 1805.11592\]](https://arxiv.org/abs/1805.11592) Playing hard exploration games by watching [\[PdF\]](https://arxiv.org/pdf/1805.11592.pdf) [\[notes\]](1805.11592)
 
 _Yusuf Aytar, Tobias Pfaff, David Budden, Tom Le Paine, Ziyu Wang, Nando de Freitas_ 
 
