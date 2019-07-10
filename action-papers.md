@@ -37,7 +37,7 @@ _read 25/07/2017_
 
 ### ICCV
 
-##### [\[Arxiv 1702.02738\]](https://arxiv.org/abs/1702.02738) Joint Discovery of Object States and Manipulation Actions [\[project page\]]https://www.di.ens.fr/willow/research/objectstates/) [\[PdF\]](https://arxiv.org/pdf/1702.02738.pdf) [\[code (matlab)\]](https://github.com/jalayrac/object-states-action) [\[notes\]](1702.02738)
+##### [\[Arxiv 1702.02738\]](https://arxiv.org/abs/1702.02738) Joint Discovery of Object States and Manipulation Actions [\[project page\]](https://www.di.ens.fr/willow/research/objectstates/) [\[PdF\]](https://arxiv.org/pdf/1702.02738.pdf) [\[code (matlab)\]](https://github.com/jalayrac/object-states-action) [\[notes\]](1702.02738)
 
 _Jean-Baptiste Alayrac, Josef Sivic, Ivan Laptev, Simon Lacoste-Julien_
 
