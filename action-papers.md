@@ -61,6 +61,14 @@ _Suriya Singh, Chetan Arora, C. V. Jawahar_
 
 _Minghuang Ma, Haoqi Fan, Kris M Kitani_
 
+## BMVC
+
+##### [\[bmvc16_142\]](http://www.bmva.org/bmvc/2016/papers/paper142/index.html) Beyond Action Recognition: Action Completion in RGB-D Data [\[PdF\]](http://people.cs.bris.ac.uk/~damen/ActionCompletion/ActionCompletion_BMVC2016.pdf) [\[notes\]](bmvc16_142)
+
+_Farnoosh Heidarivincheh, Majid Mirmehdi, Dima Damen_
+
+_read 2019/07/08_ 
+
 # 2015
 
 ## CVPR
