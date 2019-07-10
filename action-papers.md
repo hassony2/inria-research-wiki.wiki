@@ -19,6 +19,14 @@ _Yusuf Aytar, Tobias Pfaff, David Budden, Tom Le Paine, Ziyu Wang, Nando de Frei
 
 _read 2019/07/03_
 
+### BMVC
+
+##### [\[Arxiv 1805.06749\]](https://arxiv.org/abs/1805.06749) Action Completion: A Temporal Model for Moment Detection [\[project page\]](http://people.cs.bris.ac.uk/~damen/ActionCompletion//) [\[PdF\]](https://arxiv.org/pdf/1805.06749.pdf) [\[notes\]](1805.06749)
+
+_Farnoosh Heidarivincheh, Majid Mirmehdi, Dima Damen_
+
+_read 2019/07/08_
+
 ## 2017
 
 ### CVPR
