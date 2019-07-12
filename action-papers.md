@@ -9,6 +9,12 @@ _Debidatta Dwibedi, Yusuf Aytar, Jonathan Tompson, Pierre Sermanet, Andrew Zisse
 
 _read 2019/07/03_
 
+##### [\[CVPR19 1273\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Liu_Completeness_Modeling_and_Context_Separation_for_Weakly_Supervised_Temporal_Action_CVPR_2019_paper.html) Completeness Modeling and Context Separation for Weakly Supervised Temporal Action Localization [\[PdF\]](www.vie.group/media/pdf/1273.pdf) [\[Sup Mat\\](http://www.vie.group/media/pdf/1273-supp.zip) [\[code\]](https://github.com/Finspire13/CMCS-Temporal-Action-Localization) [\[notes\]](CVPR19 1273)
+
+_Daochang Liu, Tingting Jiang, Yizhou Wang_
+
+_read 2019/07/12_
+
 ## 2018
 
 ### NeurIPS
