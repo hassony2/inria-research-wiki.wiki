@@ -17,6 +17,15 @@ _read 2019/07/12_
 
 ## 2018
 
+### MM
+
+##### [\[Arxiv 1807.02929\]](https://arxiv.org/abs/1807.02929)Step-by-step Erasion, One-by-one Collection:A Weakly Supervised Temporal Action Detector [\[PdF\]](https://arxiv.org/pdf/1807.02929.pdf) [\[notes\]](1807.02929)
+
+_Jia-Xing Zhong, Nannan Li, Weijie Kong, Tao Zhang, Thomas H. Li, Ge Li_ 
+
+_read 2019/07/12_
+
+
 ### NeurIPS
 
 ##### [\[Arxiv 1805.11592\]](https://arxiv.org/abs/1805.11592) Playing hard exploration games by watching [\[PdF\]](https://arxiv.org/pdf/1805.11592.pdf) [\[notes\]](1805.11592)
