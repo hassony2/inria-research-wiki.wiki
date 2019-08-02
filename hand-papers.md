@@ -1,6 +1,7 @@
 ## Table of Contents
  - [Papers](#papers)
-    - [2018](#2017-papers)
+    - [2019](#2019-papers)
+    - [2018](#2018-papers)
     - [2017](#2017-papers)
     - [2016](#2016-papers)
     - [2015](#2015-papers)
@@ -8,6 +9,16 @@
     - [2016](#2016-theses)
 
 # Papers
+
+## 2019 papers 
+
+### Arxiv
+
+####   [\[arxiv 1907.01481\]](https://arxiv.org/abs/1907.01481) HO-3D: A Multi-User, Multi-Object Datasetfor Joint 3D Hand-Object Pose Estimation [\[PDF\]](https://arxiv.org/pdf/1907.01481.pdf)    [\[code\]]() [\[notes\]](1907.01481) 
+
+Shreyas Hampali, Markus Oberweger, Mahdi Rad, and Vincent Lepetit_
+
+_read 02/08/2019_
 
 ## 2018 papers 
 
