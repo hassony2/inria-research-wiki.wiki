@@ -112,3 +112,14 @@ _read 19/07/2017_
 _Karen Simonyan, Andrew Zisserman_
 
 _read 28/07/2017_
+
+## 2013
+
+### CVPR
+
+
+#####  Modeling Actions through State Changes[\[PdF\]](https://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Fathi_Modeling_Actions_through_2013_CVPR_paper.pdf)  [\[notes\]](action-state-changes-cvpr2013)
+
+_Alireza Fathi and James M. Rehg_
+
+_read 2019/08/05_
